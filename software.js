@@ -6,7 +6,16 @@
     buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === os));
     apps.forEach(a => { a.hidden = os !== 'all' && !a.dataset.os.split(' ').includes(os); });
   };
-  buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.filter)));
+  buttons.forEach(b => b.addEventListener('click', () => {
+    const go = () => { apps.forEach(a => a.classList.remove('wait')); show(b.dataset.filter); };
+    document.startViewTransition ? document.startViewTransition(go) : go();
+  }));
+
+  // Confirm a click at once, since the browser can take a moment to show the download
+  document.querySelectorAll('.dl:not([data-os="web"])').forEach(a => a.addEventListener('click', () => {
+    a.classList.add('going');
+    setTimeout(() => a.classList.remove('going'), 2500);
+  }));
 
   // Highlight the download that suits this device
   const ua = navigator.userAgent;

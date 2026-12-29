@@ -10,11 +10,11 @@
   <meta property="og:description" content="IT operations, technical support, software development and phone &amp; computer repair in Vancouver, BC.">
   <meta property="og:url" content="https://ipsubhi.com">
   <meta property="og:type" content="website">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&display=swap">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <header class="nav">
@@ -35,6 +35,7 @@
 
   <main id="top">
     <section class="band hero">
+      <canvas aria-hidden="true"></canvas>
       <div class="hero-text">
         <h1>Inderpreet Singh Ubhi</h1>
         <p class="lead">IT operations manager, technical support lead and developer. I also repair cellphones and computers, and build apps for Windows, Android, iPhone and the web.</p>
@@ -124,12 +125,12 @@
       <h2>Professional services</h2>
       <p class="muted">Book any of these through the request form and I'll get back to you.</p>
       <div class="pro-services">
-        <a class="pro" href="#request" data-service="Resume writing"><h3>Tech resumes</h3><p>Tailored technical resumes that show your C++, Python and Java skills to top IT employers.</p><span class="more">Book resume →</span></a>
-        <a class="pro" href="#request" data-service="Operations management"><h3>Operations management</h3><p>Streamlined technical workflows and infrastructure management for high-availability systems.</p><span class="more">Book management →</span></a>
-        <a class="pro" href="#request" data-service="Technical solutions"><h3>Technical solutions</h3><p>Deep-dive analysis and architecture for complex software problems in enterprise environments.</p><span class="more">Book solution →</span></a>
-        <a class="pro" href="#request" data-service="IT support"><h3>IT support</h3><p>Expert troubleshooting and maintenance for complex IT environments and specialized hardware.</p><span class="more">Book support →</span></a>
-        <a class="pro" href="#request" data-service="Development"><h3>Development</h3><p>Scalable full-stack development with modern frameworks, built for performance and security.</p><span class="more">Book development →</span></a>
-        <a class="pro" href="#request" data-service="Consulting"><h3>Consulting</h3><p>Advanced consulting and code optimization for C++, Java and Python applications.</p><span class="more">Book consulting →</span></a>
+        <a class="pro" href="#request" data-service="Resume writing"><h3>Tech resumes</h3><p>Tailored technical resumes that show your C++, Python and Java skills to top IT employers.</p><span class="more">Book resume<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
+        <a class="pro" href="#request" data-service="Operations management"><h3>Operations management</h3><p>Streamlined technical workflows and infrastructure management for high-availability systems.</p><span class="more">Book management<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
+        <a class="pro" href="#request" data-service="Technical solutions"><h3>Technical solutions</h3><p>Deep-dive analysis and architecture for complex software problems in enterprise environments.</p><span class="more">Book solution<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
+        <a class="pro" href="#request" data-service="IT support"><h3>IT support</h3><p>Expert troubleshooting and maintenance for complex IT environments and specialized hardware.</p><span class="more">Book support<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
+        <a class="pro" href="#request" data-service="Development"><h3>Development</h3><p>Scalable full-stack development with modern frameworks, built for performance and security.</p><span class="more">Book development<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
+        <a class="pro" href="#request" data-service="Consulting"><h3>Consulting</h3><p>Advanced consulting and code optimization for C++, Java and Python applications.</p><span class="more">Book consulting<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
       </div>
     </section>
 
@@ -282,7 +283,8 @@
     <p>© <span id="year">2026</span> Inderpreet Singh Ubhi · ipsubhi.com</p>
   </footer>
 
-  <script src="site.js"></script>
+  <script src="site.js?v=3"></script>
+  <script src="hero.js?v=3"></script>
   <script>
     const form = document.getElementById('request-form');
     const statusEl = form.querySelector('.form-status');
