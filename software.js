@@ -34,7 +34,7 @@
       if (ver && /^\d/.test(version)) ver.textContent = version;
       rel.assets.forEach(f => {
         const small = [...app.querySelectorAll('.dl')].find(a => a.href.endsWith('/' + f.name))?.querySelector('small');
-        if (small) small.textContent = size(f.size);
+        if (small) small.textContent = size(f.size) + (rel.body?.includes(`older copy of \`${f.name}\``) ? ', older version' : '');
       });
     }))
     .catch(() => {});
