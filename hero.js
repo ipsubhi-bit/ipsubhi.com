@@ -1,11 +1,11 @@
-// WebGL hero: the nine app icons as solid tiles. Without WebGL 2 the plain image wall stays in place.
+// WebGL hero: the app icons as solid tiles. Without WebGL 2 the plain image wall stays in place.
 {
   const hero = document.querySelector('.hero'), wall = hero.querySelector('.wall'), canvas = hero.querySelector('canvas');
   const links = [...wall.querySelectorAll('a')];
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const gl = canvas.getContext('webgl2', { antialias: true, failIfMajorPerformanceCaveat: true });
   const atlas = new Image();
-  if (gl) { atlas.onload = start; atlas.src = 'icons/hero-atlas.webp'; }
+  if (gl) { atlas.onload = start; atlas.src = 'icons/hero-atlas.webp?v=4'; }
 
   function start() {
     const VS = `#version 300 es
@@ -14,7 +14,7 @@
       out vec3 vNor, vPos; out vec2 vUV; out float vSide;
       void main() {
         vec3 p = uGroup * (uTile * aPos + uCenter); p.z -= 7.;
-        vNor = uGroup * uTile * aNor; vPos = p; vUV = (uCell + mix(vec2(.006), vec2(.994), aUV)) / 3.; vSide = 1. - aNor.z;
+        vNor = uGroup * uTile * aNor; vPos = p; vUV = (uCell + mix(vec2(.006), vec2(.994), aUV)) / vec2(4., 3.); vSide = 1. - aNor.z;
         gl_Position = vec4(p.xy * 3.95 * uScale + uOffset * -p.z, (-p.z - 6.) * 1.1 - 1., -p.z);
       }`;
     const FS = `#version 300 es
@@ -38,7 +38,7 @@
     if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return console.warn('Hero shader:', gl.getProgramInfoLog(prog));
     gl.useProgram(prog);
 
-    // One rounded slab, drawn nine times: a flat front plus a bevelled side wall
+    // One rounded slab, drawn once per app: a flat front plus a bevelled side wall
     const outline = [], R = .23, STEPS = 10;
     for (let c = 0; c < 4; c++) for (let i = 0; i <= STEPS; i++) {
       const a = (c + i / STEPS) * Math.PI / 2, x = Math.cos(a), y = Math.sin(a);
@@ -79,6 +79,8 @@
     const measure = () => {
       const h = hero.getBoundingClientRect(), w = wall.getBoundingClientRect(), dpr = Math.min(devicePixelRatio, 2);
       box = { w: h.width, h: h.height, size: w.width, x: w.left - h.left + w.width / 2, y: w.top - h.top + w.height / 2, wh: w.height };
+      // On phones the tiles sit below the text: hold the scroll motion until they reach mid-screen
+      box.from = Math.max(h.top + scrollY + box.y - innerHeight / 2, 0);
       canvas.width = box.w * dpr; canvas.height = box.h * dpr;
       gl.viewport(0, 0, canvas.width, canvas.height);
       gl.uniform2f(u.uScale, box.size / box.w, box.size / box.h);
@@ -86,14 +88,16 @@
     };
 
     // Uneven depths, so tiles pull apart in layers instead of as one sheet
-    const depth = [.5, 1.7, .9, 1.4, .2, 2.1, .8, 1.9, 1.2];
+    const depth = [.5, 1.7, .9, 1.1, 1.4, .2, 2.1, .8, 1.9, 1.2];
+    // Staggered columns of 3, 4 and 3, in reading order from the top
+    const spot = [[0, 1.5], [-1, 1], [1, 1], [0, .5], [-1, 0], [1, 0], [0, -.5], [-1, -1], [1, -1], [0, -1.5]];
     const lift = links.map(() => 0);
     const pointer = { x: 0, y: 0, tx: 0, ty: 0 };
     let scroll = 0, begun;
     const draw = now => {
       begun ??= now;
       const t = still ? 0 : (now - begun) / 1000;
-      const target = still ? 0 : Math.min(Math.max(scrollY / box.h, 0), 1);
+      const target = still ? 0 : Math.min(Math.max((scrollY - box.from) / box.h, 0), 1);
       scroll += (target - scroll) * .14;
       pointer.x += (pointer.tx - pointer.x) * .07; pointer.y += (pointer.ty - pointer.y) * .07;
       const group = rot(.3 + pointer.y * .16 + scroll * .45, -.38 + pointer.x * .24 - scroll * .6, .1 + scroll * .14);
@@ -101,14 +105,14 @@
       gl.uniformMatrix3fv(u.uGroup, false, group);
       gl.uniform3f(u.uLight, -2.5 + pointer.x * 3, 4 - pointer.y * 2, 1);
       links.forEach((a, i) => {
-        const col = i % 3, row = Math.floor(i / 3);
-        const p = still ? 1 : Math.min(Math.max((t - .15 - (col + row) * .09) / 1.1, 0), 1), e = 1 - (1 - p) ** 4;
+        const [col, row] = spot[i];
+        const p = still ? 1 : Math.min(Math.max((t - .15 - i * .04) / 1.1, 0), 1), e = 1 - (1 - p) ** 4;
         lift[i] += ((a.matches(':hover, :focus-visible') ? 1 : 0) - lift[i]) * (still ? 1 : .16);
         const spread = 1.19 * (1 + scroll * .35);
-        const c = [(col - 1) * spread, (1 - row) * spread + scroll * depth[i] * .25,
+        const c = [col * spread, row * spread + scroll * depth[i] * .25,
           scroll * depth[i] * 1.5 + lift[i] * .38 + (1 - e) * -(2 + depth[i]) + (still ? 0 : Math.sin(t * .8 + i * 1.7) * .045 * e)];
         gl.uniformMatrix3fv(u.uTile, false, rot((1 - e) * -1.1, (1 - e) * 1.3 + scroll * (depth[i] - 1) * .4, 0));
-        gl.uniform3fv(u.uCenter, c); gl.uniform2f(u.uCell, col, row);
+        gl.uniform3fv(u.uCenter, c); gl.uniform2f(u.uCell, i % 4, Math.floor(i / 4));
         gl.uniform1f(u.uAlpha, Math.min(p * 3, 1)); gl.uniform1f(u.uLift, lift[i]);
         if (p) gl.drawArrays(gl.TRIANGLES, 0, data.length / 8);
         // Keep the real link under its tile, so click, hover and keyboard focus all work natively
