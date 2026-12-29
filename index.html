@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#05060f">
+  <meta name="theme-color" content="#0d1022">
   <title>Inderpreet Singh Ubhi · ipsubhi</title>
   <meta name="description" content="Inderpreet Singh Ubhi, Vancouver BC: IT operations, technical support, C++/Java/Python development, and cellphone &amp; computer repair.">
   <meta property="og:title" content="Inderpreet Singh Ubhi · IT &amp; Tech Repair">
@@ -11,46 +11,53 @@
   <meta property="og:url" content="https://ipsubhi.com">
   <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
-  <div class="grid-overlay" aria-hidden="true"></div>
-
   <header class="nav">
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
       <span></span><span></span><span></span>
     </button>
-    <nav id="site-nav">
+    <nav id="site-nav" aria-label="Main">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#services">Services</a>
-      <a href="#request">Request</a>
-      <a href="#projects">Projects</a>
-      <a href="#connect" class="btn-small">Connect</a>
+      <a href="#repairs">Repairs</a>
+      <a href="software.html">Software</a>
+      <a href="#connect">Connect</a>
+      <a href="#request" class="btn-small">Book</a>
     </nav>
-    <a class="logo" href="#top" aria-label="Inderpreet Singh Ubhi, back to top">
-      <span class="wordmark">UBHI<i class="dot"></i></span>
-    </a>
+    <a class="logo" href="#top" aria-label="Inderpreet Singh Ubhi, home"><span class="wordmark">UBHI<i class="dot"></i></span></a>
   </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="orb" aria-hidden="true">
-        <span class="ring"></span>
-        <img src="favicon.svg" alt="" width="96" height="96">
+    <section class="band hero">
+      <div class="hero-text">
+        <h1>Inderpreet Singh Ubhi</h1>
+        <p class="lead">IT operations manager, technical support lead and developer. I also repair cellphones and computers, and build apps for Windows, Android, iPhone and the web.</p>
+        <p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Vancouver, BC, Canada</p>
+        <div class="hero-actions">
+          <a class="btn" href="#request">Book a service</a>
+          <a class="btn ghost" href="software.html">Download my apps</a>
+        </div>
       </div>
-      <p class="eyebrow">Hi, I'm</p>
-      <h1>Inderpreet <span class="grad-text">Singh Ubhi</span></h1>
-      <p class="lead">IT operations manager, technical support lead and developer. I also repair cellphones and computers, and build apps for Android and the web.</p>
-      <p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Vancouver, BC, Canada</p>
-      <div class="hero-actions">
-        <a class="btn" href="#request">Book a service</a>
-        <a class="btn ghost" href="#services">What I offer</a>
+      <div class="wall" role="group" aria-label="Apps I've made">
+        <a href="software.html#saaj"><img src="icons/saaj.png" alt="Saaj" width="160" height="160"></a>
+        <a href="software.html#ekrita"><img src="icons/ekrita.png" alt="EKRITA" width="160" height="160"></a>
+        <a href="software.html#flora"><img src="icons/flora.png" alt="FLORA" width="160" height="160"></a>
+        <a href="software.html#vitricsui"><img src="icons/vitricsui.png" alt="VITRICSUI" width="160" height="160"></a>
+        <a href="software.html#mail-ai"><img src="icons/mail-ai.png" alt="Mail AI" width="160" height="160"></a>
+        <a href="software.html#adshield"><img src="icons/adshield.png" alt="AdShield" width="160" height="160"></a>
+        <a href="software.html#my-journal"><img src="icons/my-journal.png" alt="MY-JOURNAL" width="160" height="160"></a>
+        <a href="software.html#bulk-messenger"><img src="icons/bulk-messenger.svg" alt="Bulk Messenger" width="160" height="160"></a>
+        <a href="software.html#pagewright"><img src="icons/pagewright.svg" alt="Pagewright" width="160" height="160"></a>
       </div>
     </section>
 
-    <section id="about" class="section">
+    <section id="about" class="band">
       <h2>About me</h2>
       <div class="about-grid">
         <div class="about-text">
@@ -68,19 +75,19 @@
       </div>
     </section>
 
-    <section id="expertise" class="section">
+    <section id="expertise" class="band">
       <h2>Expertise</h2>
       <div class="expertise">
-        <div class="exp glass-card"><span class="num">01</span><h3>C / C++</h3><p>Low-level systems programming, memory management and performance tuning for complex data structures.</p></div>
-        <div class="exp glass-card"><span class="num">02</span><h3>Java</h3><p>Enterprise architecture, multithreading and large distributed systems on the JVM.</p></div>
-        <div class="exp glass-card"><span class="num">03</span><h3>Python</h3><p>Automation, data work and rapid prototyping with clean, maintainable code.</p></div>
-        <div class="exp glass-card"><span class="num">04</span><h3>Web development</h3><p>Full-stack work focused on scalability, security and modern patterns like microservices.</p></div>
-        <div class="exp glass-card"><span class="num">05</span><h3>Operations</h3><p>Technical support and infrastructure management for high availability and efficient use of resources.</p></div>
-        <div class="exp glass-card"><span class="num">06</span><h3>Problem solving</h3><p>Debugging complex technical issues and designing robust fixes when the stakes are high.</p></div>
+        <div class="exp"><h3>C / C++</h3><p>Low-level systems programming, memory management and performance tuning for complex data structures.</p></div>
+        <div class="exp"><h3>Java</h3><p>Enterprise architecture, multithreading and large distributed systems on the JVM.</p></div>
+        <div class="exp"><h3>Python</h3><p>Automation, data work and rapid prototyping with clean, maintainable code.</p></div>
+        <div class="exp"><h3>Web development</h3><p>Full-stack work focused on scalability, security and modern patterns like microservices.</p></div>
+        <div class="exp"><h3>Operations</h3><p>Technical support and infrastructure management for high availability and efficient use of resources.</p></div>
+        <div class="exp"><h3>Problem solving</h3><p>Debugging complex technical issues and designing robust fixes when the stakes are high.</p></div>
       </div>
     </section>
 
-    <section id="experience" class="section">
+    <section id="experience" class="band">
       <h2>Experience</h2>
       <ol class="timeline">
         <li>
@@ -113,25 +120,25 @@
       </ol>
     </section>
 
-    <section id="services" class="section">
+    <section id="services" class="band light">
       <h2>Professional services</h2>
       <p class="muted">Book any of these through the request form and I'll get back to you.</p>
       <div class="pro-services">
-        <a class="pro glass-card" href="#request" data-service="Resume writing"><h3>Tech resumes</h3><p>Tailored technical resumes that show your C++, Python and Java skills to top IT employers.</p><span class="more">Book resume →</span></a>
-        <a class="pro glass-card" href="#request" data-service="Operations management"><h3>Operations management</h3><p>Streamlined technical workflows and infrastructure management for high-availability systems.</p><span class="more">Book management →</span></a>
-        <a class="pro glass-card" href="#request" data-service="Technical solutions"><h3>Technical solutions</h3><p>Deep-dive analysis and architecture for complex software problems in enterprise environments.</p><span class="more">Book solution →</span></a>
-        <a class="pro glass-card" href="#request" data-service="IT support"><h3>IT support</h3><p>Expert troubleshooting and maintenance for complex IT environments and specialized hardware.</p><span class="more">Book support →</span></a>
-        <a class="pro glass-card" href="#request" data-service="Development"><h3>Development</h3><p>Scalable full-stack development with modern frameworks, built for performance and security.</p><span class="more">Book development →</span></a>
-        <a class="pro glass-card" href="#request" data-service="Consulting"><h3>Consulting</h3><p>Advanced consulting and code optimization for C++, Java and Python applications.</p><span class="more">Book consulting →</span></a>
+        <a class="pro" href="#request" data-service="Resume writing"><h3>Tech resumes</h3><p>Tailored technical resumes that show your C++, Python and Java skills to top IT employers.</p><span class="more">Book resume →</span></a>
+        <a class="pro" href="#request" data-service="Operations management"><h3>Operations management</h3><p>Streamlined technical workflows and infrastructure management for high-availability systems.</p><span class="more">Book management →</span></a>
+        <a class="pro" href="#request" data-service="Technical solutions"><h3>Technical solutions</h3><p>Deep-dive analysis and architecture for complex software problems in enterprise environments.</p><span class="more">Book solution →</span></a>
+        <a class="pro" href="#request" data-service="IT support"><h3>IT support</h3><p>Expert troubleshooting and maintenance for complex IT environments and specialized hardware.</p><span class="more">Book support →</span></a>
+        <a class="pro" href="#request" data-service="Development"><h3>Development</h3><p>Scalable full-stack development with modern frameworks, built for performance and security.</p><span class="more">Book development →</span></a>
+        <a class="pro" href="#request" data-service="Consulting"><h3>Consulting</h3><p>Advanced consulting and code optimization for C++, Java and Python applications.</p><span class="more">Book consulting →</span></a>
       </div>
     </section>
 
-    <section id="repairs" class="section">
+    <section id="repairs" class="band light">
       <h2>Tech repair services</h2>
       <p class="muted">Phones, computers and just about any other tech. Message me to describe the problem and get a quote.</p>
       <div class="services">
-        <div class="service glass-card">
-          <div class="icon">📱</div>
+        <div class="service">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
           <h3>Cellphones &amp; tablets</h3>
           <ul>
             <li>Cracked screen &amp; back glass replacement</li>
@@ -141,8 +148,8 @@
             <li>Water damage diagnosis</li>
           </ul>
         </div>
-        <div class="service glass-card">
-          <div class="icon">💻</div>
+        <div class="service">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19.5h20"/></svg></div>
           <h3>Laptops &amp; desktops</h3>
           <ul>
             <li>Screen, keyboard &amp; battery replacement</li>
@@ -152,8 +159,8 @@
             <li>Overheating, fans &amp; cleaning</li>
           </ul>
         </div>
-        <div class="service glass-card">
-          <div class="icon">🛠️</div>
+        <div class="service">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 1 5-3.8l-2.4 2.4 1.8 1.8 2.4-2.4a4 4 0 0 1-5.3 5L7.5 18a2.1 2.1 0 0 1-3-3l8.5-8.5"/></svg></div>
           <h3>Everything else</h3>
           <ul>
             <li>Data recovery &amp; backups</li>
@@ -171,10 +178,10 @@
       </div>
     </section>
 
-    <section id="request" class="section">
+    <section id="request" class="band">
       <h2>Book a service or repair</h2>
       <p class="muted">Tell me what you need and how to reach you. I'll get back to you with a quote.</p>
-      <form id="request-form" class="form glass-card" novalidate>
+      <form id="request-form" class="form" novalidate>
         <!-- Web3Forms access key: forwards submissions to your inbox. Your email address never appears on the site. -->
         <input type="hidden" name="access_key" value="7a9786e1-c2fb-4779-aa5c-d119d5e31f47">
         <input type="hidden" name="subject" value="New request from ipsubhi.com">
@@ -229,45 +236,41 @@
       </form>
     </section>
 
-    <section id="projects" class="section">
-      <h2>Projects</h2>
-      <div class="cards">
-        <a class="card glass-card" href="https://github.com/ipsubhi-bit/MY-JOURNAL-Android" target="_blank" rel="noopener">
-          <span class="tag">Kotlin · Android</span>
-          <h3>MY-JOURNAL for Android</h3>
-          <p>A private daily journal with a Pixel-style Material You design, tuned for Samsung Galaxy phones. It has no internet permission, so your entries never leave your phone.</p>
-          <span class="more">View on GitHub →</span>
-        </a>
-        <div class="card glass-card">
-          <span class="tag">Kotlin · Android</span>
-          <h3>Bulk Messenger</h3>
-          <p>Sends SMS and MMS to a list of numbers from an Excel or CSV file and tracks delivery for each one using carrier delivery receipts.</p>
-        </div>
-        <div class="card glass-card">
-          <span class="tag">TypeScript · React Native</span>
-          <h3>Reflect</h3>
-          <p>A cross-platform app for taking a moment each day to look back and reflect, built with Expo.</p>
-        </div>
-      </div>
+    <section id="software" class="band">
+      <h2>Software I make</h2>
+      <p class="muted">Small, focused apps that solve everyday problems. All of them are ready to use now.</p>
+      <ul class="app-grid">
+        <li><a href="software.html#saaj"><img src="icons/saaj.png" alt="" width="56" height="56"><span><strong>Saaj</strong><small>Windows, Android, iPhone</small></span></a></li>
+        <li><a href="software.html#ekrita"><img src="icons/ekrita.png" alt="" width="56" height="56"><span><strong>EKRITA</strong><small>Windows, Android, iPhone</small></span></a></li>
+        <li><a href="software.html#flora"><img src="icons/flora.png" alt="" width="56" height="56"><span><strong>FLORA</strong><small>Windows, Android, Android TV, iPhone</small></span></a></li>
+        <li><a href="software.html#vitricsui"><img src="icons/vitricsui.png" alt="" width="56" height="56"><span><strong>VITRICSUI</strong><small>Windows</small></span></a></li>
+        <li><a href="software.html#mail-ai"><img src="icons/mail-ai.png" alt="" width="56" height="56"><span><strong>Mail AI</strong><small>Windows</small></span></a></li>
+        <li><a href="software.html#adshield"><img src="icons/adshield.png" alt="" width="56" height="56"><span><strong>AdShield</strong><small>Windows</small></span></a></li>
+        <li><a href="software.html#my-journal"><img src="icons/my-journal.png" alt="" width="56" height="56"><span><strong>MY-JOURNAL</strong><small>Android</small></span></a></li>
+        <li><a href="software.html#bulk-messenger"><img src="icons/bulk-messenger.svg" alt="" width="56" height="56"><span><strong>Bulk Messenger</strong><small>Android</small></span></a></li>
+        <li><a href="software.html#pagewright"><img src="icons/pagewright.svg" alt="" width="56" height="56"><span><strong>Pagewright</strong><small>Browser</small></span></a></li>
+      </ul>
+      <a class="btn" href="software.html">See all downloads</a>
+      <p class="muted">Also in the works: Reflect, a cross-platform app for taking a moment each day to look back.</p>
     </section>
 
-    <section id="connect" class="section connect">
+    <section id="connect" class="band connect">
       <h2>Connect with me</h2>
       <p class="muted">Need a repair, have a question, or want to work together? Message me on any of these.</p>
       <div class="socials">
-        <a class="glass-card social linkedin" href="https://www.linkedin.com/in/indepreet-singh-ubhi-332a79195/" target="_blank" rel="noopener">
+        <a class="social linkedin" href="https://www.linkedin.com/in/indepreet-singh-ubhi-332a79195/" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
           <span><strong>LinkedIn</strong><small>Inderpreet Singh Ubhi</small></span>
         </a>
-        <a class="glass-card social github" href="https://github.com/ipsubhi-bit" target="_blank" rel="noopener">
+        <a class="social github" href="https://github.com/ipsubhi-bit" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>
           <span><strong>GitHub</strong><small>@ipsubhi-bit</small></span>
         </a>
-        <a class="glass-card social instagram" href="https://www.instagram.com/ips_ubhi/" target="_blank" rel="noopener">
+        <a class="social instagram" href="https://www.instagram.com/ips_ubhi/" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
           <span><strong>Instagram</strong><small>@ips_ubhi</small></span>
         </a>
-        <a class="glass-card social snapchat" href="https://www.snapchat.com/add/ubhiips" target="_blank" rel="noopener">
+        <a class="social snapchat" href="https://www.snapchat.com/add/ubhiips" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 1c1 0 4.4.3 6 3.9.5 1.2.4 3.2.3 4.8v.2c.1.1.3.1.6.1.4 0 .8-.2 1.2-.3.3-.1.7 0 .9.1.4.1.6.4.6.7 0 .4-.3.7-1.1 1-.1 0-.2.1-.4.1-.6.2-1.5.5-1.7 1.1-.1.3 0 .7.2 1.1 0 0 1.4 3.2 4.6 3.7.3 0 .5.3.4.6 0 .1 0 .2-.1.3-.2.6-1.4 1-3.6 1.4-.1.1-.1.5-.2.8-.1.3-.3.5-.6.5h-.1c-.3 0-.8-.1-1.3-.2-.6-.1-1.1-.2-1.6-.2-.3 0-.6 0-1 .1-.7.1-1.3.5-1.9 1-.9.6-1.9 1.3-3.4 1.3h-.3c-1.5 0-2.5-.7-3.4-1.3-.6-.4-1.2-.9-1.9-1-.4-.1-.7-.1-1-.1-.6 0-1.1.1-1.6.2-.4.1-.7.2-1 .2-.4 0-.6-.2-.7-.5-.1-.3-.1-.6-.2-.8-2.2-.3-3.4-.8-3.6-1.4 0-.1-.1-.2-.1-.3 0-.3.2-.5.4-.6 3.2-.5 4.6-3.7 4.6-3.7.2-.4.3-.8.2-1.1-.2-.6-1.1-.9-1.7-1.1-.1 0-.3-.1-.4-.1-1-.4-1.2-.9-1.1-1.2.1-.5.7-.8 1.2-.8.1 0 .3 0 .4.1.5.2.9.3 1.2.3.3 0 .5-.1.6-.1v-.2c-.1-1.6-.2-3.6.3-4.8C7.8 1.3 11.2 1 12.2 1z"/></svg>
           <span><strong>Snapchat</strong><small>ubhiips</small></span>
         </a>
@@ -279,47 +282,8 @@
     <p>© <span id="year">2026</span> Inderpreet Singh Ubhi · ipsubhi.com</p>
   </footer>
 
+  <script src="site.js"></script>
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    // Header turns into a tighter glass bar once you scroll
-    const onScroll = () => document.body.classList.toggle('scrolled', scrollY > 20);
-    addEventListener('scroll', onScroll, { passive: true }); onScroll();
-
-    // Gentle fade-up as sections come into view
-    const revealEls = document.querySelectorAll('.section h2, .section > .muted, .about-grid, .exp, .timeline > li, .pro, .service, .steps, .form, .card, .social');
-    if ('IntersectionObserver' in window && !reduceMotion) {
-      document.documentElement.classList.add('js-reveal');
-      const io = new IntersectionObserver(entries => entries.forEach(e => {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-      }), { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-      revealEls.forEach((el, i) => { el.style.setProperty('--d', (i % 3) * 80 + 'ms'); io.observe(el); });
-    }
-
-    // Soft light that follows the pointer across glass cards
-    if (matchMedia('(hover: hover)').matches) {
-      document.querySelectorAll('.glass-card').forEach(el => el.addEventListener('pointermove', e => {
-        const r = el.getBoundingClientRect();
-        el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-        el.style.setProperty('--my', (e.clientY - r.top) + 'px');
-      }));
-    }
-
-    // Mobile menu
-    const header = document.querySelector('.nav');
-    const toggle = header.querySelector('.menu-toggle');
-    function setMenu(open) {
-      header.classList.toggle('open', open);
-      toggle.setAttribute('aria-expanded', open);
-      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    }
-    toggle.addEventListener('click', () => setMenu(!header.classList.contains('open')));
-    header.querySelectorAll('nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-    matchMedia('(min-width: 761px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
-
     const form = document.getElementById('request-form');
     const statusEl = form.querySelector('.form-status');
     const button = form.querySelector('button[type="submit"]');

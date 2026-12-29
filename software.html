@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1022">
+  <title>Software · ipsubhi</title>
+  <meta name="description" content="Free apps by Inderpreet Singh Ubhi for Windows, Android, Android TV and iPhone. Download the installers directly.">
+  <meta property="og:title" content="Software by Inderpreet Singh Ubhi">
+  <meta property="og:description" content="Apps for Windows, Android, Android TV and iPhone. Download the installers directly.">
+  <meta property="og:url" content="https://ipsubhi.com/software.html">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" aria-label="Main">
+      <a href="./#about">About</a>
+      <a href="./#experience">Experience</a>
+      <a href="./#services">Services</a>
+      <a href="./#repairs">Repairs</a>
+      <a href="software.html" aria-current="page">Software</a>
+      <a href="./#connect">Connect</a>
+      <a href="./#request" class="btn-small">Book</a>
+    </nav>
+    <a class="logo" href="./" aria-label="Inderpreet Singh Ubhi, home"><span class="wordmark">UBHI<i class="dot"></i></span></a>
+  </header>
+
+  <main id="top">
+    <section class="band page-head">
+      <h1>Software</h1>
+      <p class="lead">Apps I make, ready to download. Pick your device and the installer starts right away, with no account needed.</p>
+      <div class="filters" role="group" aria-label="Show apps for">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="windows" aria-pressed="false">Windows</button>
+        <button type="button" data-filter="android" aria-pressed="false">Android</button>
+        <button type="button" data-filter="tv" aria-pressed="false">Android TV</button>
+        <button type="button" data-filter="iphone" aria-pressed="false">iPhone</button>
+        <button type="button" data-filter="web" aria-pressed="false">Browser</button>
+      </div>
+    </section>
+
+    <!-- To add an app: copy one <li>, change its id, icon, text and links, and add the app to apps.json in ipsubhi-bit/downloads. -->
+    <ul class="band apps">
+      <li class="app" id="saaj" data-os="windows android iphone">
+        <img src="icons/saaj.png" alt="" width="88" height="88">
+        <div class="app-text">
+          <h2>Saaj <span class="ver">0.1.2.3</span></h2>
+          <p>Music from YouTube, SoundCloud and your own files, with one queue that follows you across every device you own.</p>
+          <p class="note">Android 8 or later, iOS 18 or later. Works with Android Auto.</p>
+        </div>
+        <div class="dls">
+          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/saaj/Saaj-Windows-Setup.exe" aria-label="Download Saaj for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>122 MB</small></span></a>
+          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/saaj/Saaj-Windows-Portable.exe" aria-label="Download Saaj for Windows portable"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows portable<small>111 MB</small></span></a>
+          <a class="dl" data-os="android" href="https://github.com/ipsubhi-bit/downloads/releases/download/saaj/Saaj-Android.apk" aria-label="Download Saaj for Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android<small>4.4 MB</small></span></a>
+          <a class="dl" data-os="iphone" href="https://github.com/ipsubhi-bit/downloads/releases/download/saaj/Saaj-iPhone-unsigned.ipa" aria-label="Download Saaj for iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>iPhone<small>0.4 MB</small></span></a>
+        </div>
+      </li>
+      <li class="app" id="ekrita" data-os="windows android iphone">
+        <img src="icons/ekrita.png" alt="" width="88" height="88">
+        <div class="app-text">
+          <h2>EKRITA <span class="ver">1.4.0</span></h2>
+          <p>Links your PC and phones privately: chat, send files and clipboard, and control one device from another. End-to-end encrypted.</p>
+          <p class="note">Android 9 or later. Install it on the PC first, then pair your phone by QR code.</p>
+        </div>
+        <div class="dls">
+          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/ekrita/EKRITA-Windows-Setup.exe" aria-label="Download EKRITA for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>27 MB</small></span></a>
+          <a class="dl" data-os="android" href="https://github.com/ipsubhi-bit/downloads/releases/download/ekrita/EKRITA-Android.apk" aria-label="Download EKRITA for Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android<small>13 MB</small></span></a>
+          <a class="dl" data-os="iphone" href="https://github.com/ipsubhi-bit/downloads/releases/download/ekrita/EKRITA-iPhone-unsigned.ipa" aria-label="Download EKRITA for iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>iPhone<small>0.5 MB</small></span></a>
+        </div>
+      </li>
+      <li class="app" id="flora" data-os="windows android tv iphone">
+        <img src="icons/flora.png" alt="" width="88" height="88">
+        <div class="app-text">
+          <h2>FLORA <span class="ver">0.3.2</span></h2>
+          <p>A smooth IPTV player for Stalker and Ministra portals. It includes no channels: use the portal and MAC address from your own provider.</p>
+          <p class="note">Windows 10 or 11, Android 5 or later, iOS 15 or later. The TV app also runs on Fire TV.</p>
+        </div>
+        <div class="dls">
+          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/flora/FLORA-Windows-Setup.exe" aria-label="Download FLORA for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>25 MB</small></span></a>
+          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/flora/FLORA-Windows-Portable.zip" aria-label="Download FLORA for Windows portable"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows portable<small>32 MB</small></span></a>
+          <a class="dl" data-os="android" href="https://github.com/ipsubhi-bit/downloads/releases/download/flora/FLORA-Android.apk" aria-label="Download FLORA for Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android<small>2.9 MB</small></span></a>
+          <a class="dl" data-os="tv" href="https://github.com/ipsubhi-bit/downloads/releases/download/flora/FLORA-Android-TV.apk" aria-label="Download FLORA for Android TV"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android TV<small>2.6 MB</small></span></a>
+          <a class="dl" data-os="iphone" href="https://github.com/ipsubhi-bit/downloads/releases/download/flora/FLORA-iPhone-unsigned.ipa" aria-label="Download FLORA for iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>iPhone<small>15 MB</small></span></a>
+        </div>
+      </li>
+      <li class="app" id="vitricsui" data-os="windows">
+        <img src="icons/vitricsui.png" alt="" width="88" height="88">
+        <div class="app-text">
+          <h2>VITRICSUI <span class="ver">1.4.0</span></h2>
+          <p>A glass top bar, dock, search and widgets for Windows 11, in one small native app. Switch it off and the normal taskbar comes back.</p>
+          <p class="note">Windows 11. No administrator rights needed to install.</p>
+        </div>
+        <div class="dls">
+          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/vitricsui/VITRICSUI-Windows-Setup.exe" aria-label="Download VITRICSUI for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>2.3 MB</small></span></a>
+        </div>
+      </li>
+      <li class="app" id="mail-ai" data-os="windows">
+        <img src="icons/mail-ai.png" alt="" width="88" height="88">
+        <div class="app-text">
+          <h2>Mail AI <span class="ver">2.0</span></h2>
+          <p>A mail app for Gmail, iCloud, Yahoo and IMAP that summarizes, drafts replies and flags phishing. The AI runs on your PC, so your email stays there.</p>
+          <p class="note">A large download because the AI model is included. Most mail providers need an app password.</p>
+        </div>
+        <div class="dls">
+          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/mail-ai/MailAI-Windows-Setup.exe" aria-label="Download Mail AI for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>1.95 GB</small></span></a>
+        </div>
+      </li>
+      <li class="app" id="adshield" data-os="windows">
+        <img src="icons/adshield.png" alt="" width="88" height="88">
+        <div class="app-text">
+          <h2>AdShield <span class="ver">1.1.0</span></h2>
+          <p>Blocks ads, trackers and malware domains across Windows, with a browser extension that stops pop-ups and hidden click traps.</p>
+          <p class="note">Needs administrator approval, because it edits the Windows hosts file. The extension works in Chrome, Edge, Brave and Opera.</p>
+        </div>
+        <div class="dls">
+          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/adshield/AdShield-Windows.exe" aria-label="Download AdShield for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>29 KB</small></span></a>
+        </div>
+      </li>
+      <li class="app" id="my-journal" data-os="android">
+        <img src="icons/my-journal.png" alt="" width="88" height="88">
+        <div class="app-text">
+          <h2>MY-JOURNAL <span class="ver">1.0</span></h2>
+          <p>A private daily journal with moods, dictation and reflection questions. It has no internet permission, so entries stay on your phone unless you share them.</p>
+          <p class="note">Android 8 or later.</p>
+        </div>
+        <div class="dls">
+          <a class="dl" data-os="android" href="https://github.com/ipsubhi-bit/downloads/releases/download/my-journal/MY-JOURNAL-Android.apk" aria-label="Download MY-JOURNAL for Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android<small>2.1 MB</small></span></a>
+        </div>
+      </li>
+      <li class="app" id="bulk-messenger" data-os="android">
+        <img src="icons/bulk-messenger.svg" alt="" width="88" height="88">
+        <div class="app-text">
+          <h2>Bulk Messenger <span class="ver">2.0</span></h2>
+          <p>Sends SMS and MMS to a list of numbers from an Excel or CSV file, and tracks SMS delivery for each one with carrier receipts.</p>
+          <p class="note">Android 7 or later. Only message people who have agreed to hear from you.</p>
+        </div>
+        <div class="dls">
+          <a class="dl" data-os="android" href="https://github.com/ipsubhi-bit/downloads/releases/download/bulk-messenger/BulkMessenger-Android.apk" aria-label="Download Bulk Messenger for Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android<small>6.0 MB</small></span></a>
+        </div>
+      </li>
+      <li class="app" id="pagewright" data-os="web">
+        <img src="icons/pagewright.svg" alt="" width="88" height="88">
+        <div class="app-text">
+          <h2>Pagewright</h2>
+          <p>A PDF editor that runs in your browser. Edit text and images, sign, redact, reorder pages and convert files. Your documents are not uploaded.</p>
+          <p class="note">Nothing to install.</p>
+        </div>
+        <div class="dls">
+          <a class="dl" data-os="web" href="https://ipsubhi-bit.github.io/pagewright/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 17 7m0 0H9.5M17 7v7.5"/></svg><span>Open in browser</span></a>
+        </div>
+      </li>
+    </ul>
+
+    <section class="band light" id="install">
+      <h2>Installing</h2>
+      <div class="how">
+        <div><h3>Windows</h3><p>My installers aren't code-signed, so Windows may say it "protected your PC". Choose <b>More info</b>, then <b>Run anyway</b>.</p></div>
+        <div><h3>Android</h3><p>Open the downloaded APK. If Android asks, allow your browser or file manager to <b>install unknown apps</b>. Play Protect may also show a warning.</p></div>
+        <div><h3>iPhone</h3><p>These files aren't signed by Apple. Install them with <b>AltStore</b> or <b>Sideloadly</b> and your own Apple account. Free accounts must refresh the app every 7 days.</p></div>
+      </div>
+      <p class="muted">Something not working? <a class="link" href="./#connect">Message me</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Inderpreet Singh Ubhi · ipsubhi.com</p>
+  </footer>
+
+  <script src="site.js"></script>
+  <script src="software.js"></script>
+</body>
+</html>
