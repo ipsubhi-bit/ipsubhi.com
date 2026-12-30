@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#5ee7ff">
+  <meta name="theme-color" content="#05070d">
   <title>Software · ipsubhi</title>
   <meta name="description" content="Free apps by Inderpreet Singh Ubhi for Windows, Android, Android TV and iPhone. Download the installers directly.">
   <meta property="og:title" content="Software by Inderpreet Singh Ubhi">
@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Hanken+Grotesk:wght@400..700&display=swap">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <header class="nav">
@@ -35,9 +35,9 @@
   </header>
 
   <main id="top">
-    <section class="wrap page-head cyan">
+    <section class="wrap page-head ink">
       <h1>Software</h1>
-      <p class="lead">Apps I make, ready to download. Pick your device and the installer starts right away, with no account needed.</p>
+      <p class="lead">Apps I make. Some download right away. For the others, send a request and your private download opens here once I approve it.</p>
       <div class="filters" role="group" aria-label="Show apps for">
         <button type="button" data-filter="all" aria-pressed="true">All</button>
         <button type="button" data-filter="windows" aria-pressed="false">Windows</button>
@@ -72,9 +72,7 @@
           <p class="note">Android 9 or later. Install it on the PC first, then pair your phone by QR code.</p>
         </div>
         <div class="dls">
-          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/ekrita/EKRITA-Windows-Setup.exe" aria-label="Download EKRITA for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>49 MB</small></span></a>
-          <a class="dl" data-os="android" href="https://github.com/ipsubhi-bit/downloads/releases/download/ekrita/EKRITA-Android.apk" aria-label="Download EKRITA for Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android<small>13 MB</small></span></a>
-          <a class="dl" data-os="iphone" href="https://github.com/ipsubhi-bit/downloads/releases/download/ekrita/EKRITA-iPhone-unsigned.ipa" aria-label="Download EKRITA for iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>iPhone<small>0.5 MB</small></span></a>
+          <button class="dl ask" type="button" aria-label="Request EKRITA"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5.5 11h13v9h-13z"/></svg><span>Request access<small>Windows, Android, iPhone</small></span></button>
         </div>
       </li>
       <li class="app" id="flora" data-os="windows android tv iphone">
@@ -85,11 +83,7 @@
           <p class="note">Windows 10 or 11, Android 5 or later, iOS 15 or later. The TV app also runs on Fire TV.</p>
         </div>
         <div class="dls">
-          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/flora/FLORA-Windows-Setup.exe" aria-label="Download FLORA for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>25 MB</small></span></a>
-          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/flora/FLORA-Windows-Portable.zip" aria-label="Download FLORA for Windows portable"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows portable<small>32 MB</small></span></a>
-          <a class="dl" data-os="android" href="https://github.com/ipsubhi-bit/downloads/releases/download/flora/FLORA-Android.apk" aria-label="Download FLORA for Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android<small>2.9 MB</small></span></a>
-          <a class="dl" data-os="tv" href="https://github.com/ipsubhi-bit/downloads/releases/download/flora/FLORA-Android-TV.apk" aria-label="Download FLORA for Android TV"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android TV<small>2.6 MB</small></span></a>
-          <a class="dl" data-os="iphone" href="https://github.com/ipsubhi-bit/downloads/releases/download/flora/FLORA-iPhone-unsigned.ipa" aria-label="Download FLORA for iPhone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>iPhone<small>15 MB</small></span></a>
+          <button class="dl ask" type="button" aria-label="Request FLORA"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5.5 11h13v9h-13z"/></svg><span>Request access<small>Windows, Android, Android TV, iPhone</small></span></button>
         </div>
       </li>
       <li class="app" id="noxil" data-os="windows android">
@@ -100,8 +94,7 @@
           <p class="note">Windows 10 or 11 (64-bit), Android 8 or later. Independent, not made or approved by Rogers, Fido or TELUS.</p>
         </div>
         <div class="dls">
-          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/noxil/Noxil-Windows-Setup.exe" aria-label="Download Noxil for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>3.1 MB</small></span></a>
-          <a class="dl" data-os="android" href="https://github.com/ipsubhi-bit/downloads/releases/download/noxil/Noxil-Android.apk" aria-label="Download Noxil for Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android<small>4.1 MB</small></span></a>
+          <button class="dl ask" type="button" aria-label="Request Noxil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5.5 11h13v9h-13z"/></svg><span>Request access<small>Windows, Android</small></span></button>
         </div>
       </li>
       <li class="app" id="vitricsui" data-os="windows">
@@ -112,7 +105,7 @@
           <p class="note">Windows 11. No administrator rights needed to install.</p>
         </div>
         <div class="dls">
-          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/vitricsui/VITRICSUI-Windows-Setup.exe" aria-label="Download VITRICSUI for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>2.3 MB</small></span></a>
+          <button class="dl ask" type="button" aria-label="Request VITRICSUI"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5.5 11h13v9h-13z"/></svg><span>Request access<small>Windows</small></span></button>
         </div>
       </li>
       <li class="app" id="mail-ai" data-os="windows">
@@ -123,7 +116,7 @@
           <p class="note">A large download because the AI model is included. Most mail providers need an app password.</p>
         </div>
         <div class="dls">
-          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/mail-ai/MailAI-Windows-Setup.exe" aria-label="Download Mail AI for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>1.95 GB</small></span></a>
+          <button class="dl ask" type="button" aria-label="Request Mail AI"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5.5 11h13v9h-13z"/></svg><span>Request access<small>Windows</small></span></button>
         </div>
       </li>
       <li class="app" id="adshield" data-os="windows">
@@ -134,7 +127,7 @@
           <p class="note">Needs administrator approval, because it edits the Windows hosts file. The extension works in Chrome, Edge, Brave and Opera.</p>
         </div>
         <div class="dls">
-          <a class="dl" data-os="windows" href="https://github.com/ipsubhi-bit/downloads/releases/download/adshield/AdShield-Windows.exe" aria-label="Download AdShield for Windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Windows<small>29 KB</small></span></a>
+          <button class="dl ask" type="button" aria-label="Request AdShield"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5.5 11h13v9h-13z"/></svg><span>Request access<small>Windows</small></span></button>
         </div>
       </li>
       <li class="app" id="my-journal" data-os="android">
@@ -156,7 +149,7 @@
           <p class="note">Android 7 or later. Only message people who have agreed to hear from you.</p>
         </div>
         <div class="dls">
-          <a class="dl" data-os="android" href="https://github.com/ipsubhi-bit/downloads/releases/download/bulk-messenger/BulkMessenger-Android.apk" aria-label="Download Bulk Messenger for Android"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 20h14"/></svg><span>Android<small>6.0 MB</small></span></a>
+          <button class="dl ask" type="button" aria-label="Request Bulk Messenger"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5.5 11h13v9h-13z"/></svg><span>Request access<small>Android</small></span></button>
         </div>
       </li>
       <li class="app" id="pagewright" data-os="web">
@@ -183,11 +176,29 @@
     </section>
   </main>
 
+  <dialog id="ask" aria-labelledby="ask-h">
+    <form class="form" novalidate>
+      <h2 id="ask-h">Request access</h2>
+      <label>Your name
+        <input type="text" name="name" required maxlength="80" autocomplete="name">
+      </label>
+      <label>Email
+        <input type="email" name="email" required maxlength="160" autocomplete="email">
+      </label>
+      <label>What would you like to use it for? (optional)
+        <textarea name="note" rows="3" maxlength="500"></textarea>
+      </label>
+      <p class="muted">I use these only to answer your request.</p>
+      <p class="form-status" role="status"></p>
+      <div class="actions"><button class="btn" type="submit">Send request</button><button class="btn ghost" type="button" data-close>Cancel</button></div>
+    </form>
+  </dialog>
+
   <footer class="wrap">
     <p>© <span id="year">2026</span> Inderpreet Singh Ubhi · ipsubhi.com</p>
   </footer>
 
   <script src="site.js?v=4"></script>
-  <script src="software.js?v=4"></script>
+  <script src="software.js?v=5"></script>
 </body>
 </html>

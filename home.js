@@ -5,10 +5,10 @@ if (window.gsap && window.ScrollTrigger && window.SplitText) {
   const mm = gsap.matchMedia(), css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
   mm.add('(prefers-reduced-motion: no-preference)', () => {
-    // Opening: the name rises out of a mask, line by line, while hero.js assembles the tiles
+    // Opening: the name rises out of a mask, line by line while figure.js gathers the points
     SplitText.create('h1', { type: 'lines', mask: 'lines', autoSplit: true,
       onSplit: s => { s.masks.forEach(m => { m.style.paddingBottom = '.14em'; m.style.marginBottom = '-.14em'; }); return gsap.from(s.lines, { yPercent: 115, duration: 1.2, stagger: .1, ease: 'expo.out' }); } });
-    gsap.from('.intro > :not(h1)', { opacity: 0, y: 20, duration: .9, delay: .3, stagger: .08, ease: 'power3.out', clearProps: 'transform' });
+    gsap.from('.hero .intro > :not(h1)', { opacity: 0, y: 20, duration: .9, delay: .3, stagger: .08, ease: 'power3.out', clearProps: 'transform' });
 
     // About: words light up at reading pace
     SplitText.create('.statement', { type: 'words', tag: 'span', aria: 'none', autoSplit: true,

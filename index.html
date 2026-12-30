@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#5ee7ff">
+  <meta name="theme-color" content="#05070d">
   <title>Inderpreet Singh Ubhi · ipsubhi</title>
   <meta name="description" content="Inderpreet Singh Ubhi, Vancouver BC: IT operations, technical support, C++/Java/Python development, and cellphone &amp; computer repair.">
   <meta property="og:title" content="Inderpreet Singh Ubhi · IT &amp; Tech Repair">
@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Hanken+Grotesk:wght@400..700&display=swap">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <header class="nav">
@@ -35,29 +35,17 @@
   </header>
 
   <main id="top">
-    <section class="cyan stage wrap">
-      <canvas aria-hidden="true"></canvas>
+    <section class="ink hero wrap">
       <div class="intro">
-        <h1>Inderpreet Singh Ubhi</h1>
+        <h1><span class="outline">Inderpreet</span> Singh Ubhi</h1>
         <p class="lead">IT operations manager, technical support lead and developer. I also repair cellphones and computers, and build apps for Windows, Android, iPhone and the web.</p>
-        <p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Vancouver, BC, Canada</p>
+        <dl class="facts"><div><dt>In IT since</dt><dd>2016</dd></div><div><dt>Apps made</dt><dd>10</dd></div><div><dt>Based in</dt><dd>Vancouver, BC</dd></div></dl>
         <div class="actions">
           <a class="btn" href="#software">See my work</a>
           <a class="btn ghost" href="#request">Book a service</a>
         </div>
       </div>
-      <div class="wall" role="group" aria-label="Apps I've made">
-        <a href="software.html#saaj"><img src="icons/saaj.png" alt="Saaj" width="160" height="160"></a>
-        <a href="software.html#ekrita"><img src="icons/ekrita.png" alt="EKRITA" width="160" height="160"></a>
-        <a href="software.html#flora"><img src="icons/flora.png" alt="FLORA" width="160" height="160"></a>
-        <a href="software.html#noxil"><img src="icons/noxil.svg" alt="Noxil" width="160" height="160"></a>
-        <a href="software.html#vitricsui"><img src="icons/vitricsui.png" alt="VITRICSUI" width="160" height="160"></a>
-        <a href="software.html#mail-ai"><img src="icons/mail-ai.png" alt="Mail AI" width="160" height="160"></a>
-        <a href="software.html#adshield"><img src="icons/adshield.png" alt="AdShield" width="160" height="160"></a>
-        <a href="software.html#my-journal"><img src="icons/my-journal.png" alt="MY-JOURNAL" width="160" height="160"></a>
-        <a href="software.html#bulk-messenger"><img src="icons/bulk-messenger.svg" alt="Bulk Messenger" width="160" height="160"></a>
-        <a href="software.html#pagewright"><img src="icons/pagewright.svg" alt="Pagewright" width="160" height="160"></a>
-      </div>
+      <div class="figure" role="img" aria-label="Portrait made of points of light: a smiling Sikh man with a turban, beard and glasses"><img src="figure.webp" alt="" width="900" height="900" fetchpriority="high"></div>
     </section>
 
     <section id="software" aria-labelledby="work-h">
@@ -69,7 +57,7 @@
             <p class="what">Links your PC and phones privately: chat, send files and clipboard, and control one device from another. End-to-end encrypted.</p>
             <ul><li>Shows the PC's screen on your phone as live video</li><li>Shares the clipboard, links and files up to 100 MB</li><li>Wakes a sleeping PC from your phone</li></ul>
             <dl><div><dt>Built with</dt><dd>Kotlin, Swift, Python</dd></div><div><dt>Runs on</dt><dd>Windows, Android, iPhone</dd></div></dl>
-            <div class="actions"><a class="btn" href="software.html#ekrita">Get EKRITA</a></div>
+            <div class="actions"><a class="btn" href="software.html#ekrita">Request EKRITA</a></div>
           </div>
           <div class="pics"><img class="desk" src="shots/ekrita-devices.webp" alt="EKRITA on Windows, listing paired devices" width="1180" height="790" loading="lazy"><img class="hand" src="shots/ekrita-phone.webp" alt="EKRITA on Android, controlling the PC" width="420" height="911" loading="lazy"></div>
         </div>
@@ -81,7 +69,7 @@
             <p class="what">A glass top bar, dock, search and widgets for Windows 11, in one small native app. Switch it off and the normal taskbar comes back.</p>
             <ul><li>Searches apps, files and the text inside documents</li><li>Dock with live previews of open windows</li><li>Nine themes, from clear glass to solid</li></ul>
             <dl><div><dt>Built with</dt><dd>C++</dd></div><div><dt>Runs on</dt><dd>Windows</dd></div></dl>
-            <div class="actions"><a class="btn" href="software.html#vitricsui">Get VITRICSUI</a></div>
+            <div class="actions"><a class="btn" href="software.html#vitricsui">Request VITRICSUI</a></div>
           </div>
           <div class="pics"><img class="desk square" src="shots/vitricsui.webp" alt="VITRICSUI settings, showing its themes" width="760" height="660" loading="lazy"></div>
         </div>
@@ -105,7 +93,7 @@
             <p class="what">Sends SMS and MMS to a list of numbers from an Excel or CSV file, and tracks SMS delivery for each one with carrier receipts.</p>
             <ul><li>Imports Excel and CSV, and skips duplicates</li><li>Counts a message as delivered only when the carrier confirms it</li><li>Exports the full delivery report</li></ul>
             <dl><div><dt>Built with</dt><dd>Kotlin</dd></div><div><dt>Runs on</dt><dd>Android</dd></div></dl>
-            <div class="actions"><a class="btn" href="software.html#bulk-messenger">Get Bulk Messenger</a></div>
+            <div class="actions"><a class="btn" href="software.html#bulk-messenger">Request Bulk Messenger</a></div>
           </div>
           <div class="pics"><img class="hand a" src="shots/bulk-messenger.webp" alt="Bulk Messenger delivery dashboard" width="520" height="1074" loading="lazy"><img class="hand b" src="shots/bulk-messenger-reports.webp" alt="Delivery status for each number" width="520" height="1074" loading="lazy"></div>
         </div>
@@ -122,8 +110,28 @@
           <div class="pics"><img class="desk" src="shots/pagewright.webp" alt="Pagewright, editing a line in a PDF" width="1180" height="790" loading="lazy"></div>
         </div>
       </article>
-      <div class="wrap more">
-        <h2>More apps</h2>
+      <div class="more ink">
+        <div class="stage wrap">
+          <canvas aria-hidden="true"></canvas>
+          <div class="intro">
+            <h2>More apps</h2>
+            <p class="lead">Ten in all, for Windows, Android, iPhone and the browser.</p>
+            <div class="actions"><a class="btn" href="software.html">See all downloads</a></div>
+          </div>
+          <div class="wall" role="group" aria-label="Apps I've made">
+        <a href="software.html#saaj"><img src="icons/saaj.png" alt="Saaj" width="160" height="160"></a>
+        <a href="software.html#ekrita"><img src="icons/ekrita.png" alt="EKRITA" width="160" height="160"></a>
+        <a href="software.html#flora"><img src="icons/flora.png" alt="FLORA" width="160" height="160"></a>
+        <a href="software.html#noxil"><img src="icons/noxil.svg" alt="Noxil" width="160" height="160"></a>
+        <a href="software.html#vitricsui"><img src="icons/vitricsui.png" alt="VITRICSUI" width="160" height="160"></a>
+        <a href="software.html#mail-ai"><img src="icons/mail-ai.png" alt="Mail AI" width="160" height="160"></a>
+        <a href="software.html#adshield"><img src="icons/adshield.png" alt="AdShield" width="160" height="160"></a>
+        <a href="software.html#my-journal"><img src="icons/my-journal.png" alt="MY-JOURNAL" width="160" height="160"></a>
+        <a href="software.html#bulk-messenger"><img src="icons/bulk-messenger.svg" alt="Bulk Messenger" width="160" height="160"></a>
+        <a href="software.html#pagewright"><img src="icons/pagewright.svg" alt="Pagewright" width="160" height="160"></a>
+      </div>
+        </div>
+        <div class="wrap">
         <ul>
         <li><a href="software.html#saaj"><img src="icons/saaj.png" alt="" width="72" height="72"><span class="more-name">Saaj</span><span class="more-what">Music from YouTube, SoundCloud and your own files, with one queue that follows you across every device you own.</span><span class="more-meta"><span>TypeScript, Kotlin, Swift</span> <span>Windows, Android, iPhone</span></span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></a></li>
         <li><a href="software.html#flora"><img src="icons/flora.png" alt="" width="72" height="72"><span class="more-name">FLORA</span><span class="more-what">A smooth IPTV player for Stalker and Ministra portals. It includes no channels: use the portal and MAC address from your own provider.</span><span class="more-meta"><span>Dart, Kotlin</span> <span>Windows, Android, Android TV, iPhone</span></span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></a></li>
@@ -131,7 +139,8 @@
         <li><a href="software.html#mail-ai"><img src="icons/mail-ai.png" alt="" width="72" height="72"><span class="more-name">Mail AI</span><span class="more-what">A mail app for Gmail, iCloud, Yahoo and IMAP that summarizes, drafts replies and flags phishing. The AI runs on your PC, so your email stays there.</span><span class="more-meta"><span>JavaScript</span> <span>Windows</span></span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></a></li>
         <li><a href="software.html#adshield"><img src="icons/adshield.png" alt="" width="72" height="72"><span class="more-name">AdShield</span><span class="more-what">Blocks ads, trackers and malware domains across Windows, with a browser extension that stops pop-ups and hidden click traps.</span><span class="more-meta"><span>PowerShell, JavaScript</span> <span>Windows</span></span><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></a></li>
         </ul>
-        <p class="after"><a class="btn" href="software.html">See all downloads</a><span>Also in the works: Reflect, a cross-platform app for taking a moment each day to look back.</span></p>
+        <p class="after">Also in the works: Reflect, a cross-platform app for taking a moment each day to look back.</p>
+        </div>
       </div>
     </section>
 
@@ -342,8 +351,9 @@
   <script src="vendor/ScrollTrigger.min.js"></script>
   <script src="vendor/SplitText.min.js"></script>
   <script src="site.js?v=4"></script>
-  <script src="home.js?v=2"></script>
-  <script src="hero.js?v=6"></script>
+  <script src="figure.js?v=1" defer></script>
+  <script src="home.js?v=3"></script>
+  <script src="hero.js?v=7"></script>
   <script>
     const form = document.getElementById('request-form');
     const statusEl = form.querySelector('.form-status');
