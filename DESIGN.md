@@ -1,60 +1,48 @@
 ---
 name: ipsubhi.com
-description: Near-black surfaces, thin borders, two-tone headings, real app screenshots, one cyan accent.
+description: A portfolio. The person owns cyan, each project owns its own colour, and real screenshots do the talking.
 colors:
-  canvas: "#08090a"
-  panel: "#0e0f11"
-  raise: "#17181b"
-  hover: "#1e2024"
-  hairline: "#212327"
-  hairline-strong: "#33363c"
-  field-border: "#63676f"
-  ink: "#f7f8f8"
-  ink-soft: "#d0d3d8"
-  ink-muted: "#8f949d"
-  accent: "#5ee7ff"
-  button: "#e6e7e9"
-  on-button: "#08090a"
+  cyan: "#5ee7ff"      # the person: opening, booking, the logo dot
+  ink: "#0b1020"       # header, experience, repairs, footer
+  white: "#ffffff"
+  tint: "#f1f5fb"
+  muted: "#4a5571"
+  projects: { ekrita: "#2fbf71", vitricsui: "#ffae4a", my-journal: "#cfc0ff", bulk-messenger: "#2459d6", pagewright: "#14433b" }
 typography:
-  family: Inter (variable, optical sizing on)
-  display: { size: 42-76px, weight: 590, lineHeight: 1.02, letterSpacing: -0.035em }
-  statement: { size: 28-46px, weight: 510, lineHeight: 1.22, letterSpacing: -0.025em }
-  heading: { size: 24-34px, weight: 590, lineHeight: 1.2, letterSpacing: -0.02em }
-  lead: { size: 19px, weight: 400, lineHeight: 1.55 }
-  body: { size: 16px, weight: 400, lineHeight: 1.6 }
-  small: { size: 14px, weight: 400-510 }
-rounded: { control: 8px, tile: 10px, panel: 14px, pill: 99px, app-icon: 23% }
-spacing: { content-width: 1200px, gutter: 20px-5vw, section: 80-152px, panel-padding: 28px }
+  display: Bricolage Grotesque, weight 750, narrow width (84-94%), tracking -0.022em or looser
+  text: Hanken Grotesk, 17px / 1.6
+  name: 54-138px
+  section-heading: 42-80px
+  project-name: 37-66px
+rounded: { button: 12px, screenshot: 14px, phone-screenshot: 28px, app-icon: 23% }
+spacing: { content-width: 1320px, section: 80-152px }
 ---
 
 # Design rules for ipsubhi.com
 
 The values above live as CSS variables at the top of `style.css`. Change them there and here together.
-Starting point: the Linear entry in VoltAgent/awesome-design-md (MIT) and linear.app itself. The logo, accent, words and artwork are our own.
 
-## Look
-- Depth comes from stepped surfaces (canvas, panel, raise, hover) and 1px borders. Only the app window and the screenshots inside it cast a shadow.
-- The accent means "active": focus, the selected repair, the logo dot. It is never a background for a section, and never used for body text.
-- Main buttons are light pills on dark. One main button per section.
-- App icons and screenshots supply the rest of the colour. No gradients behind text, and no stock art.
+## Order
+Name, work, about, experience, services, repairs, booking, contact. A visitor meets the person, then sees proof, then can hire them.
+
+## Colour
+- A project's colour comes from its own icon or theme and fills the whole panel. Set it once, on `#work-<app>`.
+- An icon the same colour as its panel gets a white edge.
+- Quiet sections (white, tint, ink) separate the loud ones. No gradients behind text.
+
+## Adding a project
+Copy an `<article class="project">`, give it an id and a colour, and add real screenshots with sample data only. Without a good screenshot, use a row under "More apps" instead.
 
 ## Type
-- Section headings are two-tone: the name in ink, then one plain sentence in muted grey. Never put a small label above a heading.
-- Sentence case everywhere. Body text stays under 60 characters a line where it stands alone.
-
-## Components
-- **App window:** list on the left, app on the right, real screenshot. Apps without a screenshot show their icon.
-- **Ruled panel:** cells in one box split by hairlines, not separate cards. The lines brighten near the pointer.
-- **Rows:** experience reads like a changelog: years, role, what was done.
-- **Form:** labels above fields, field borders at 3:1 contrast or better.
+- Plain headings in sentence case. No small labels above headings.
+- Lists are ruled rows, not grids of cards.
 
 ## Motion (GSAP)
-- One main moment: the phone comes apart as you scroll, and each repair points at its part.
-- Supporting: headline lines rise once, the app window lies flat as it scrolls in, the About text lights up word by word.
-- Do not add a fade to every section. Hovered items stay still and something inside them moves.
-- Animate only transform, opacity, colour and short blurs. Nothing loops off screen.
-- With reduced motion on, or without JavaScript, everything is visible and the phone rests open.
+- Main moment: each project panel slides over the last one, which sinks back, while its screens drift into place.
+- Second moment: the phone comes apart as you scroll and each repair points at its part.
+- Supporting: the name rises once, and the About text lights up word by word. Nothing else fades in.
+- Panels stack only when a whole one fits on screen. On phones they simply scroll.
+- With reduced motion on, or without JavaScript, everything is visible and still.
 
 ## Access
-- Text contrast 4.5:1 or better. Every control works by keyboard, with a 2px accent focus ring.
-- Touch targets are at least 38px high, 44px on phones.
+Text contrast 4.5:1 or better on every colour, visible keyboard focus, and touch targets at least 38px high.

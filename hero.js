@@ -95,7 +95,7 @@
     const draw = now => {
       // Assemble once the tiles are properly on screen, and pull apart only after they pass the middle
       const mid = hero.getBoundingClientRect().top + box.y;
-      if (!still && begun === undefined && mid > innerHeight * .95) return;
+      if (!still && begun === undefined && mid - box.h / 2 > innerHeight * .95) return;
       begun ??= now;
       const t = still ? 0 : (now - begun) / 1000;
       const target = still ? 0 : Math.min(Math.max((innerHeight * .45 - mid) / box.h, 0), 1);

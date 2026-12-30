@@ -1,59 +1,29 @@
-// Home page: the app window, and all GSAP motion. Everything is visible and usable without this file.
-{
-  // App window: a normal tab list (click, arrow keys, Home and End)
-  const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
-  const pane = tab => document.getElementById(tab.getAttribute('aria-controls'));
-  const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  const select = tab => {
-    if (tab.getAttribute('aria-selected') === 'true') return;
-    tabs.forEach(t => {
-      const on = t === tab;
-      t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; pane(t).hidden = !on;
-    });
-    const row = tab.parentElement;
-    row.scrollTo({ left: tab.offsetLeft - (row.clientWidth - tab.offsetWidth) / 2, behavior: calm.matches ? 'auto' : 'smooth' });
-    if (window.gsap && !calm.matches) {
-      gsap.fromTo(pane(tab).querySelectorAll('.pane-text > *'), { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: .4, stagger: .03, ease: 'power3.out', overwrite: true });
-      gsap.fromTo(pane(tab).querySelectorAll('.pane-shot > *'), { opacity: 0, y: 36, filter: 'blur(8px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: .6, stagger: .07, ease: 'expo.out', overwrite: true, clearProps: 'filter' });
-    }
-  };
-  tabs.forEach((tab, i) => {
-    tab.addEventListener('click', () => select(tab));
-    tab.addEventListener('keydown', e => {
-      const to = { ArrowDown: i + 1, ArrowRight: i + 1, ArrowUp: i - 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
-      if (to === undefined) return;
-      e.preventDefault();
-      const next = tabs[(to + tabs.length) % tabs.length];
-      next.focus(); select(next);
-    });
-  });
-
-  // Hairlines brighten near the pointer
-  document.querySelectorAll('.cells').forEach(c => c.addEventListener('pointermove', e => {
-    const r = c.getBoundingClientRect();
-    c.style.setProperty('--x', e.clientX - r.left + 'px'); c.style.setProperty('--y', e.clientY - r.top + 'px');
-  }));
-}
-
+// Home page motion (GSAP). The page is complete and usable without this file.
 if (window.gsap && window.ScrollTrigger && window.SplitText) {
   gsap.registerPlugin(ScrollTrigger, SplitText);
   ScrollTrigger.config({ ignoreMobileResize: true });
   const mm = gsap.matchMedia(), css = name => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 
   mm.add('(prefers-reduced-motion: no-preference)', () => {
-    // Opening: headline lines rise out of a mask, then the window swings up
-    SplitText.create('.hero h1', { type: 'lines', mask: 'lines', autoSplit: true,
-      onSplit: s => gsap.from(s.lines, { yPercent: 105, duration: 1.1, stagger: .09, ease: 'expo.out' }) });
-    gsap.from('.hero .lead, .hero-actions', { opacity: 0, y: 18, filter: 'blur(6px)', duration: .9, delay: .25, stagger: .1, ease: 'power3.out', clearProps: 'filter,transform' });
-    gsap.from('.window-space', { opacity: 0, y: 90, duration: 1.3, delay: .35, ease: 'expo.out', clearProps: 'transform' });
-    // and lies flat as it is scrolled into view
-    gsap.fromTo('.window', { rotationX: 16, scale: .96 }, { rotationX: 0, scale: 1, ease: 'none',
-      scrollTrigger: { trigger: '.window-space', start: 'top 85%', end: 'top 18%', scrub: .6 } });
+    // Opening: the name rises out of a mask, line by line, while hero.js assembles the tiles
+    SplitText.create('h1', { type: 'lines', mask: 'lines', autoSplit: true,
+      onSplit: s => { s.masks.forEach(m => { m.style.paddingBottom = '.14em'; m.style.marginBottom = '-.14em'; }); return gsap.from(s.lines, { yPercent: 115, duration: 1.2, stagger: .1, ease: 'expo.out' }); } });
+    gsap.from('.intro > :not(h1)', { opacity: 0, y: 20, duration: .9, delay: .3, stagger: .08, ease: 'power3.out', clearProps: 'transform' });
 
     // About: words light up at reading pace
     SplitText.create('.statement', { type: 'words', tag: 'span', aria: 'none', autoSplit: true,
       onSplit: s => gsap.fromTo(s.words, { color: css('--unread') }, { color: css('--text'), stagger: .1, ease: 'none',
         scrollTrigger: { trigger: '.statement', start: 'top 78%', end: 'bottom 48%', scrub: true } }) });
+  });
+
+  // Work: a panel sinks back as the next colour slides over it, and its screens drift at their own depth
+  mm.add('(prefers-reduced-motion: no-preference) and (min-width: 1001px) and (min-height: 700px)', () => {
+    const panels = gsap.utils.toArray('.project');
+    panels.forEach((panel, i) => {
+      const next = panels[i + 1] || document.querySelector('.more');
+      gsap.to(panel.firstElementChild, { scale: .9, opacity: .35, ease: 'none', scrollTrigger: { trigger: next, start: 'top bottom', end: 'top 64px', scrub: true } });
+      gsap.from(panel.querySelectorAll('.pics img'), { y: k => 140 + k * 170, rotation: k => k ? 7 : -3, ease: 'power1.out', scrollTrigger: { trigger: panel, start: 'top bottom', end: 'top 64px', scrub: .5 } });
+    });
   });
 
   // Repairs: scrolling takes the phone apart, then points to the part behind each fix
