@@ -14,7 +14,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 }
 // Lists arrive one item after another as they scroll into view. Anything on screen, or opened by a direct #link, is left alone.
 if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const groups = document.querySelectorAll('.expertise, .timeline, .pro-services, .services, .steps, .app-grid, .socials, .apps, .how');
+  const groups = document.querySelectorAll('.apps, .how');
   const io = new IntersectionObserver(entries => {
     entries.filter(e => e.isIntersecting).forEach((e, i) => {
       io.unobserve(e.target);

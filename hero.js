@@ -1,6 +1,6 @@
-// WebGL hero: the app icons as solid tiles. Without WebGL 2 the plain image wall stays in place.
+// 3D tiles in the Software section: the app icons as solid tiles. Without WebGL 2 the plain image wall stays in place.
 {
-  const hero = document.querySelector('.hero'), wall = hero.querySelector('.wall'), canvas = hero.querySelector('canvas');
+  const hero = document.querySelector('.stage'), wall = hero.querySelector('.wall'), canvas = hero.querySelector('canvas');
   const links = [...wall.querySelectorAll('a')];
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const gl = canvas.getContext('webgl2', { antialias: true, failIfMajorPerformanceCaveat: true });
@@ -79,8 +79,6 @@
     const measure = () => {
       const h = hero.getBoundingClientRect(), w = wall.getBoundingClientRect(), dpr = Math.min(devicePixelRatio, 2);
       box = { w: h.width, h: h.height, size: w.width, x: w.left - h.left + w.width / 2, y: w.top - h.top + w.height / 2, wh: w.height };
-      // On phones the tiles sit below the text: hold the scroll motion until they reach mid-screen
-      box.from = Math.max(h.top + scrollY + box.y - innerHeight / 2, 0);
       canvas.width = box.w * dpr; canvas.height = box.h * dpr;
       gl.viewport(0, 0, canvas.width, canvas.height);
       gl.uniform2f(u.uScale, box.size / box.w, box.size / box.h);
@@ -95,9 +93,12 @@
     const pointer = { x: 0, y: 0, tx: 0, ty: 0 };
     let scroll = 0, begun;
     const draw = now => {
+      // Assemble once the tiles are properly on screen, and pull apart only after they pass the middle
+      const mid = hero.getBoundingClientRect().top + box.y;
+      if (!still && begun === undefined && mid > innerHeight * .95) return;
       begun ??= now;
       const t = still ? 0 : (now - begun) / 1000;
-      const target = still ? 0 : Math.min(Math.max((scrollY - box.from) / box.h, 0), 1);
+      const target = still ? 0 : Math.min(Math.max((innerHeight * .45 - mid) / box.h, 0), 1);
       scroll += (target - scroll) * .14;
       pointer.x += (pointer.tx - pointer.x) * .07; pointer.y += (pointer.ty - pointer.y) * .07;
       const group = rot(.3 + pointer.y * .16 + scroll * .45, -.38 + pointer.x * .24 - scroll * .6, .1 + scroll * .14);

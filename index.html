@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0d1022">
+  <meta name="theme-color" content="#08090a">
   <title>Inderpreet Singh Ubhi · ipsubhi</title>
   <meta name="description" content="Inderpreet Singh Ubhi, Vancouver BC: IT operations, technical support, C++/Java/Python development, and cellphone &amp; computer repair.">
   <meta property="og:title" content="Inderpreet Singh Ubhi · IT &amp; Tech Repair">
@@ -13,37 +13,276 @@
   <link rel="icon" href="favicon.svg?v=3" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&display=swap">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..650&display=swap">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
   <header class="nav">
-    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-      <span></span><span></span><span></span>
-    </button>
+    <a class="logo" href="#top" aria-label="Inderpreet Singh Ubhi, home"><span class="wordmark">UBHI<i class="dot"></i></span></a>
     <nav id="site-nav" aria-label="Main">
       <a href="#about">About</a>
-      <a href="#experience">Experience</a>
       <a href="#services">Services</a>
       <a href="#repairs">Repairs</a>
+      <a href="#experience">Experience</a>
       <a href="software.html">Software</a>
       <a href="#connect">Connect</a>
       <a href="#request" class="btn-small">Book</a>
     </nav>
-    <a class="logo" href="#top" aria-label="Inderpreet Singh Ubhi, home"><span class="wordmark">UBHI<i class="dot"></i></span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
   </header>
 
   <main id="top">
-    <section class="band hero">
-      <canvas aria-hidden="true"></canvas>
-      <div class="hero-text">
-        <h1>Inderpreet Singh Ubhi</h1>
-        <p class="lead">IT operations manager, technical support lead and developer. I also repair cellphones and computers, and build apps for Windows, Android, iPhone and the web.</p>
-        <p class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Vancouver, BC, Canada</p>
-        <div class="hero-actions">
-          <a class="btn" href="#request">Book a service</a>
-          <a class="btn ghost" href="software.html">Download my apps</a>
+    <section class="hero wrap">
+      <h1>I run IT, repair devices and build software</h1>
+      <p class="lead">I'm Inderpreet Singh Ubhi, an operations manager and developer in Vancouver, BC. Book a repair or a service, or download the apps I make.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#request">Book a service</a>
+        <a class="btn ghost" href="software.html">Download my apps</a>
+      </div>
+      <div class="window-space">
+        <div class="window">
+          <div class="side">
+            <p class="side-title" id="apps-label">My apps</p>
+            <div class="tabs" role="tablist" aria-labelledby="apps-label" aria-orientation="vertical">
+            <button type="button" role="tab" id="tab-ekrita" aria-controls="pane-ekrita" aria-selected="true"><img src="icons/ekrita.png" alt="" width="20" height="20"><span>EKRITA</span></button>
+            <button type="button" role="tab" id="tab-vitricsui" aria-controls="pane-vitricsui" aria-selected="false" tabindex=-1><img src="icons/vitricsui.png" alt="" width="20" height="20"><span>VITRICSUI</span></button>
+            <button type="button" role="tab" id="tab-my-journal" aria-controls="pane-my-journal" aria-selected="false" tabindex=-1><img src="icons/my-journal.png" alt="" width="20" height="20"><span>MY-JOURNAL</span></button>
+            <button type="button" role="tab" id="tab-bulk-messenger" aria-controls="pane-bulk-messenger" aria-selected="false" tabindex=-1><img src="icons/bulk-messenger.svg" alt="" width="20" height="20"><span>Bulk Messenger</span></button>
+            <button type="button" role="tab" id="tab-pagewright" aria-controls="pane-pagewright" aria-selected="false" tabindex=-1><img src="icons/pagewright.svg" alt="" width="20" height="20"><span>Pagewright</span></button>
+            <button type="button" role="tab" id="tab-saaj" aria-controls="pane-saaj" aria-selected="false" tabindex=-1><img src="icons/saaj.png" alt="" width="20" height="20"><span>Saaj</span></button>
+            <button type="button" role="tab" id="tab-flora" aria-controls="pane-flora" aria-selected="false" tabindex=-1><img src="icons/flora.png" alt="" width="20" height="20"><span>FLORA</span></button>
+            <button type="button" role="tab" id="tab-noxil" aria-controls="pane-noxil" aria-selected="false" tabindex=-1><img src="icons/noxil.svg" alt="" width="20" height="20"><span>Noxil</span></button>
+            <button type="button" role="tab" id="tab-mail-ai" aria-controls="pane-mail-ai" aria-selected="false" tabindex=-1><img src="icons/mail-ai.png" alt="" width="20" height="20"><span>Mail AI</span></button>
+            <button type="button" role="tab" id="tab-adshield" aria-controls="pane-adshield" aria-selected="false" tabindex=-1><img src="icons/adshield.png" alt="" width="20" height="20"><span>AdShield</span></button>
+            </div>
+          </div>
+          <div class="pane">
+            <article role="tabpanel" id="pane-ekrita" aria-labelledby="tab-ekrita">
+              <div class="pane-text">
+                <img src="icons/ekrita.png" alt="" width="48" height="48">
+                <h2>EKRITA</h2>
+                <p>Links your PC and phones privately: chat, send files and clipboard, and control one device from another. End-to-end encrypted.</p>
+                <p class="plat">Windows, Android, iPhone</p>
+                <a class="btn small" href="software.html#ekrita">Download EKRITA</a>
+              </div>
+              <div class="pane-shot"><img class="shot wide" src="shots/ekrita.webp" alt="EKRITA on Windows: a chat between a PC and a phone" width="1180" height="790"><img class="shot over" src="shots/ekrita-phone.webp" alt="EKRITA on Android, controlling the PC" width="420" height="911"></div>
+            </article>
+            <article role="tabpanel" id="pane-vitricsui" aria-labelledby="tab-vitricsui" hidden>
+              <div class="pane-text">
+                <img src="icons/vitricsui.png" alt="" width="48" height="48">
+                <h2>VITRICSUI</h2>
+                <p>A glass top bar, dock, search and widgets for Windows 11, in one small native app. Switch it off and the normal taskbar comes back.</p>
+                <p class="plat">Windows</p>
+                <a class="btn small" href="software.html#vitricsui">Download VITRICSUI</a>
+              </div>
+              <div class="pane-shot"><img class="shot wide" src="shots/vitricsui.webp" alt="VITRICSUI settings: themes, dock and glass depth" width="760" height="660" loading="lazy"></div>
+            </article>
+            <article role="tabpanel" id="pane-my-journal" aria-labelledby="tab-my-journal" hidden>
+              <div class="pane-text">
+                <img src="icons/my-journal.png" alt="" width="48" height="48">
+                <h2>MY-JOURNAL</h2>
+                <p>A private daily journal with moods, dictation and reflection questions. It has no internet permission, so entries stay on your phone unless you share them.</p>
+                <p class="plat">Android</p>
+                <a class="btn small" href="software.html#my-journal">Download MY-JOURNAL</a>
+              </div>
+              <div class="pane-shot"><img class="shot tall" src="shots/my-journal.webp" alt="MY-JOURNAL: today's mood check-in and writing prompts" width="520" height="1125" loading="lazy"></div>
+            </article>
+            <article role="tabpanel" id="pane-bulk-messenger" aria-labelledby="tab-bulk-messenger" hidden>
+              <div class="pane-text">
+                <img src="icons/bulk-messenger.svg" alt="" width="48" height="48">
+                <h2>Bulk Messenger</h2>
+                <p>Sends SMS and MMS to a list of numbers from an Excel or CSV file, and tracks SMS delivery for each one with carrier receipts.</p>
+                <p class="plat">Android</p>
+                <a class="btn small" href="software.html#bulk-messenger">Download Bulk Messenger</a>
+              </div>
+              <div class="pane-shot"><img class="shot tall" src="shots/bulk-messenger.webp" alt="Bulk Messenger: delivery dashboard" width="520" height="1074" loading="lazy"></div>
+            </article>
+            <article role="tabpanel" id="pane-pagewright" aria-labelledby="tab-pagewright" hidden>
+              <div class="pane-text">
+                <img src="icons/pagewright.svg" alt="" width="48" height="48">
+                <h2>Pagewright</h2>
+                <p>A PDF editor that runs in your browser. Edit text and images, sign, redact, reorder pages and convert files. Your documents are not uploaded.</p>
+                <p class="plat">Browser</p>
+                <a class="btn small" href="software.html#pagewright">Open Pagewright</a>
+              </div>
+              <div class="pane-shot"><img class="shot wide" src="shots/pagewright.webp" alt="Pagewright: editing a line of text in a PDF" width="1180" height="790" loading="lazy"></div>
+            </article>
+            <article role="tabpanel" id="pane-saaj" aria-labelledby="tab-saaj" hidden>
+              <div class="pane-text">
+                <img src="icons/saaj.png" alt="" width="48" height="48">
+                <h2>Saaj</h2>
+                <p>Music from YouTube, SoundCloud and your own files, with one queue that follows you across every device you own.</p>
+                <p class="plat">Windows, Android, iPhone</p>
+                <a class="btn small" href="software.html#saaj">Download Saaj</a>
+              </div>
+              <div class="pane-shot"><img class="big-icon" src="icons/saaj.png" alt="" width="160" height="160"></div>
+            </article>
+            <article role="tabpanel" id="pane-flora" aria-labelledby="tab-flora" hidden>
+              <div class="pane-text">
+                <img src="icons/flora.png" alt="" width="48" height="48">
+                <h2>FLORA</h2>
+                <p>A smooth IPTV player for Stalker and Ministra portals. It includes no channels: use the portal and MAC address from your own provider.</p>
+                <p class="plat">Windows, Android, Android TV, iPhone</p>
+                <a class="btn small" href="software.html#flora">Download FLORA</a>
+              </div>
+              <div class="pane-shot"><img class="big-icon" src="icons/flora.png" alt="" width="160" height="160"></div>
+            </article>
+            <article role="tabpanel" id="pane-noxil" aria-labelledby="tab-noxil" hidden>
+              <div class="pane-text">
+                <img src="icons/noxil.svg" alt="" width="48" height="48">
+                <h2>Noxil</h2>
+                <p>A light, private browser for Rogers, Fido and TELUS activations at a store counter. One tap signs out and clears everything after each customer.</p>
+                <p class="plat">Windows, Android</p>
+                <a class="btn small" href="software.html#noxil">Download Noxil</a>
+              </div>
+              <div class="pane-shot"><img class="big-icon" src="icons/noxil.svg" alt="" width="160" height="160"></div>
+            </article>
+            <article role="tabpanel" id="pane-mail-ai" aria-labelledby="tab-mail-ai" hidden>
+              <div class="pane-text">
+                <img src="icons/mail-ai.png" alt="" width="48" height="48">
+                <h2>Mail AI</h2>
+                <p>A mail app for Gmail, iCloud, Yahoo and IMAP that summarizes, drafts replies and flags phishing. The AI runs on your PC, so your email stays there.</p>
+                <p class="plat">Windows</p>
+                <a class="btn small" href="software.html#mail-ai">Download Mail AI</a>
+              </div>
+              <div class="pane-shot"><img class="big-icon" src="icons/mail-ai.png" alt="" width="160" height="160"></div>
+            </article>
+            <article role="tabpanel" id="pane-adshield" aria-labelledby="tab-adshield" hidden>
+              <div class="pane-text">
+                <img src="icons/adshield.png" alt="" width="48" height="48">
+                <h2>AdShield</h2>
+                <p>Blocks ads, trackers and malware domains across Windows, with a browser extension that stops pop-ups and hidden click traps.</p>
+                <p class="plat">Windows</p>
+                <a class="btn small" href="software.html#adshield">Download AdShield</a>
+              </div>
+              <div class="pane-shot"><img class="big-icon" src="icons/adshield.png" alt="" width="160" height="160"></div>
+            </article>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <section id="about" class="wrap">
+      <h2 class="sr">About me</h2>
+      <p class="statement">I've worked in IT since 2016, moving from consulting to leading technical support and now managing operations for enterprise clients. My work sits where software, infrastructure and people meet: keeping systems running, fixing hard problems, and helping teams work better under pressure.</p>
+      <div class="about-more">
+        <p>I'm also a hands-on cellphone and computer technician. I diagnose and repair phones, tablets, laptops and desktops, from cracked screens and dead batteries to slow computers, software problems and lost data.</p>
+        <p>In my own time I write software, turning everyday problems into small, focused apps like a private journal for Android and a bulk messaging tool that tracks delivery for every number.</p>
+      </div>
+      <ul class="skills">
+          <li>C / C++</li><li>Java</li><li>Python</li><li>Web development</li>
+          <li>IT operations</li><li>Technical support</li><li>Problem solving</li>
+          <li>Phone repair</li><li>Computer repair</li><li>Diagnostics</li>
+          <li>Data recovery</li><li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li>
+          <li>TypeScript</li><li>React Native</li><li>Android</li>
+        </ul>
+    </section>
+
+    <section id="services" class="wrap ruled">
+      <h2>Professional services. <span>Book any of these and I'll get back to you.</span></h2>
+      <div class="cells">
+        <a class="cell pro" href="#request" data-service="Resume writing" aria-label="Book resume: Tailored technical resumes that show your C++, Python and Java skills to top IT employers."><p><strong>Tech resumes.</strong> Tailored technical resumes that show your C++, Python and Java skills to top IT employers.</p><span class="round"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></span></a>
+        <a class="cell pro" href="#request" data-service="Operations management" aria-label="Book management: Streamlined technical workflows and infrastructure management for high-availability systems."><p><strong>Operations management.</strong> Streamlined technical workflows and infrastructure management for high-availability systems.</p><span class="round"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></span></a>
+        <a class="cell pro" href="#request" data-service="Technical solutions" aria-label="Book solution: Deep-dive analysis and architecture for complex software problems in enterprise environments."><p><strong>Technical solutions.</strong> Deep-dive analysis and architecture for complex software problems in enterprise environments.</p><span class="round"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></span></a>
+        <a class="cell pro" href="#request" data-service="IT support" aria-label="Book support: Expert troubleshooting and maintenance for complex IT environments and specialized hardware."><p><strong>IT support.</strong> Expert troubleshooting and maintenance for complex IT environments and specialized hardware.</p><span class="round"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></span></a>
+        <a class="cell pro" href="#request" data-service="Development" aria-label="Book development: Scalable full-stack development with modern frameworks, built for performance and security."><p><strong>Development.</strong> Scalable full-stack development with modern frameworks, built for performance and security.</p><span class="round"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></span></a>
+        <a class="cell pro" href="#request" data-service="Consulting" aria-label="Book consulting: Advanced consulting and code optimization for C++, Java and Python applications."><p><strong>Consulting.</strong> Advanced consulting and code optimization for C++, Java and Python applications.</p><span class="round"><svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-5.5-5.5M19 12l-5.5 5.5"/></svg></span></a>
+      </div>
+    </section>
+
+    <section id="repairs" class="ruled">
+      <div class="teardown wrap">
+        <div class="teardown-text">
+          <h2>Tech repair. <span>Phones, computers and just about any other tech.</span></h2>
+          <h3>Cellphones &amp; tablets</h3>
+          <ul class="fixes"><li data-part="screen">Cracked screen &amp; back glass replacement</li><li data-part="battery">Battery replacement</li><li data-part="port">Charging port, speaker &amp; microphone fixes</li><li data-part="camera">Camera &amp; button repairs</li><li data-part="board">Water damage diagnosis</li></ul>
+          <a class="btn" href="#request" data-service="Device repair">Get a repair quote</a>
+        </div>
+        <div class="phone-stage" aria-hidden="true"><div class="phone">
+          <svg class="layer" data-part="screen" style="--z:-150" viewBox="0 0 240 500"><rect x="2" y="2" width="236" height="496" rx="38"/><rect x="16" y="16" width="112" height="112" rx="28"/><circle cx="46" cy="46" r="20"/><circle cx="98" cy="46" r="20"/><circle cx="72" cy="96" r="20"/><path class="soft" d="M88 250h64M88 262h40"/></svg>
+          <svg class="layer" data-part="board" style="--z:-70" viewBox="0 0 240 500"><path d="M14 40a24 24 0 0 1 24-24h164a24 24 0 0 1 24 24v420a24 24 0 0 1-24 24H38a24 24 0 0 1-24-24v-26h150V176H14z"/><rect x="178" y="190" width="34" height="34" rx="4"/><rect x="176" y="240" width="38" height="54" rx="4"/><rect x="182" y="312" width="28" height="28" rx="4"/><rect x="28" y="30" width="60" height="34" rx="4"/><path class="soft" d="M195 224v16M195 294v18M195 340v60l-30 30H60M88 47h40l20 20v60M40 64v90M60 64v60h50M28 450h90M28 462h60"/><circle cx="30" cy="166" r="4"/><circle cx="212" cy="470" r="4"/><circle cx="30" cy="446" r="4"/><circle cx="212" cy="30" r="4"/></svg>
+          <svg class="layer" data-part="camera" style="--z:-6" viewBox="0 0 240 500"><rect x="20" y="20" width="104" height="104" rx="24"/><circle cx="48" cy="48" r="18"/><circle cx="48" cy="48" r="9" class="soft"/><circle cx="96" cy="48" r="18"/><circle cx="96" cy="48" r="9" class="soft"/><circle cx="72" cy="96" r="18"/><circle cx="72" cy="96" r="9" class="soft"/><rect x="229" y="150" width="7" height="46" rx="3"/><rect x="229" y="208" width="7" height="70" rx="3"/></svg>
+          <svg class="layer" data-part="port" style="--z:46" viewBox="0 0 240 500"><rect x="18" y="444" width="204" height="40" rx="12"/><rect x="94" y="456" width="52" height="16" rx="8"/><circle cx="36" cy="464" r="2.5" class="soft"/><circle cx="46" cy="464" r="2.5" class="soft"/><circle cx="56" cy="464" r="2.5" class="soft"/><circle cx="66" cy="464" r="2.5" class="soft"/><circle cx="174" cy="464" r="2.5" class="soft"/><circle cx="184" cy="464" r="2.5" class="soft"/><circle cx="194" cy="464" r="2.5" class="soft"/><circle cx="204" cy="464" r="2.5" class="soft"/></svg>
+          <svg class="layer" data-part="battery" style="--z:96" viewBox="0 0 240 500"><rect x="22" y="184" width="136" height="240" rx="12"/><rect x="66" y="172" width="48" height="12" rx="4"/><path class="soft" d="M90 214v24M78 226h24M78 398h24"/><rect x="40" y="256" width="100" height="124" rx="6" class="soft"/></svg>
+          <svg class="layer" data-part="screen" style="--z:168" viewBox="0 0 240 500"><rect x="8" y="8" width="224" height="484" rx="34"/><rect x="24" y="60" width="38" height="38" rx="11" class="soft"/><rect x="75" y="60" width="38" height="38" rx="11" class="soft"/><rect x="126" y="60" width="38" height="38" rx="11" class="soft"/><rect x="177" y="60" width="38" height="38" rx="11" class="soft"/><rect x="24" y="116" width="38" height="38" rx="11" class="soft"/><rect x="75" y="116" width="38" height="38" rx="11" class="soft"/><rect x="126" y="116" width="38" height="38" rx="11" class="soft"/><rect x="177" y="116" width="38" height="38" rx="11" class="soft"/><rect x="24" y="172" width="38" height="38" rx="11" class="soft"/><rect x="75" y="172" width="38" height="38" rx="11" class="soft"/><rect x="126" y="172" width="38" height="38" rx="11" class="soft"/><rect x="177" y="172" width="38" height="38" rx="11" class="soft"/><rect x="24" y="228" width="38" height="38" rx="11" class="soft"/><rect x="75" y="228" width="38" height="38" rx="11" class="soft"/><rect x="126" y="228" width="38" height="38" rx="11" class="soft"/><rect x="177" y="228" width="38" height="38" rx="11" class="soft"/><rect x="24" y="410" width="192" height="62" rx="20" class="soft"/></svg>
+          <svg class="layer" data-part="screen" style="--z:232" viewBox="0 0 240 500"><rect x="2" y="2" width="236" height="496" rx="38" class="glass"/><rect x="88" y="16" width="64" height="18" rx="9"/><path class="crack" d="M238 92l-52 34-24 50 12 48-30 44M186 126l-44-14-34 20M162 176l-46 8-22 34M174 224l40 22 10 36M116 184l-20-26M144 268l-34 8"/></svg>
+        </div></div>
+      </div>
+      <div class="wrap">
+        <div class="cells two">
+          <div class="cell"><h3>Laptops &amp; desktops</h3><ul>
+            <li>Screen, keyboard &amp; battery replacement</li>
+            <li>SSD &amp; RAM upgrades for speed</li>
+            <li>Windows install, setup &amp; updates</li>
+            <li>Virus &amp; malware removal</li>
+            <li>Overheating, fans &amp; cleaning</li>
+          </ul></div>
+          <div class="cell"><h3>Everything else</h3><ul>
+            <li>Data recovery &amp; backups</li>
+            <li>Phone-to-phone data transfer</li>
+            <li>Wi-Fi, printer &amp; home network setup</li>
+            <li>Game consoles &amp; other electronics</li>
+            <li>Not sure? Just ask</li>
+          </ul></div>
+        </div>
+        <ol class="steps">
+          <li><a href="#request" data-service="Device repair">Fill in the request form</a> or message me</li>
+          <li>I diagnose it and give you a quote</li>
+          <li>I fix it and get it back to you</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="experience" class="wrap ruled">
+      <h2>Experience. <span>In IT since 2016.</span></h2>
+      <ol class="timeline">
+        <li>
+          <span class="when">2022–Present</span>
+          <h3>Senior Operations Manager</h3>
+          <ul>
+            <li>Optimized technical support workflows for enterprise clients.</li>
+            <li>Managed cross-functional teams in high-pressure environments.</li>
+            <li>Implemented digital blueprint systems for IT infrastructure.</li>
+          </ul>
+        </li>
+        <li>
+          <span class="when">2019–2022</span>
+          <h3>Technical Support Lead</h3>
+          <ul>
+            <li>Solved complex problems in C++ and Java systems.</li>
+            <li>Developed automated support protocols for large-scale deployments.</li>
+            <li>Collaborated with developers on technical architecture.</li>
+          </ul>
+        </li>
+        <li>
+          <span class="when">2016–2019</span>
+          <h3>IT Consultant</h3>
+          <ul>
+            <li>Consulted on operations management for tech startups.</li>
+            <li>Specialized in Python-based automation solutions.</li>
+            <li>Managed technical documentation and support tickets.</li>
+          </ul>
+        </li>
+      </ol>
+      <h2 class="second" id="expertise">Expertise. <span>What I bring to the work.</span></h2>
+      <ul class="expertise">
+        <li><h3>C / C++</h3><p>Low-level systems programming, memory management and performance tuning for complex data structures.</p></li>
+        <li><h3>Java</h3><p>Enterprise architecture, multithreading and large distributed systems on the JVM.</p></li>
+        <li><h3>Python</h3><p>Automation, data work and rapid prototyping with clean, maintainable code.</p></li>
+        <li><h3>Web development</h3><p>Full-stack work focused on scalability, security and modern patterns like microservices.</p></li>
+        <li><h3>Operations</h3><p>Technical support and infrastructure management for high availability and efficient use of resources.</p></li>
+        <li><h3>Problem solving</h3><p>Debugging complex technical issues and designing robust fixes when the stakes are high.</p></li>
+      </ul>
+    </section>
+
+    <section id="software" class="stage wrap ruled">
+      <canvas aria-hidden="true"></canvas>
+      <div class="stage-text">
+        <h2>Software I make. <span>Small, focused apps that solve everyday problems.</span></h2>
+        <p class="muted">All of them are ready to use now. Also in the works: Reflect, a cross-platform app for taking a moment each day to look back.</p>
+        <a class="btn" href="software.html">See all downloads</a>
       </div>
       <div class="wall" role="group" aria-label="Apps I've made">
         <a href="software.html#saaj"><img src="icons/saaj.png" alt="Saaj" width="160" height="160"></a>
@@ -59,130 +298,8 @@
       </div>
     </section>
 
-    <section id="about" class="band">
-      <h2>About me</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>I've worked in IT since 2016, moving from consulting to leading technical support and now managing operations for enterprise clients. My work sits where software, infrastructure and people meet: keeping systems running, fixing hard problems, and helping teams work better under pressure.</p>
-          <p>I'm also a hands-on cellphone and computer technician. I diagnose and repair phones, tablets, laptops and desktops, from cracked screens and dead batteries to slow computers, software problems and lost data.</p>
-          <p>In my own time I write software, turning everyday problems into small, focused apps like a private journal for Android and a bulk messaging tool that tracks delivery for every number.</p>
-        </div>
-        <ul class="skills">
-          <li>C / C++</li><li>Java</li><li>Python</li><li>Web development</li>
-          <li>IT operations</li><li>Technical support</li><li>Problem solving</li>
-          <li>Phone repair</li><li>Computer repair</li><li>Diagnostics</li>
-          <li>Data recovery</li><li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li>
-          <li>TypeScript</li><li>React Native</li><li>Android</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="expertise" class="band">
-      <h2>Expertise</h2>
-      <div class="expertise">
-        <div class="exp"><h3>C / C++</h3><p>Low-level systems programming, memory management and performance tuning for complex data structures.</p></div>
-        <div class="exp"><h3>Java</h3><p>Enterprise architecture, multithreading and large distributed systems on the JVM.</p></div>
-        <div class="exp"><h3>Python</h3><p>Automation, data work and rapid prototyping with clean, maintainable code.</p></div>
-        <div class="exp"><h3>Web development</h3><p>Full-stack work focused on scalability, security and modern patterns like microservices.</p></div>
-        <div class="exp"><h3>Operations</h3><p>Technical support and infrastructure management for high availability and efficient use of resources.</p></div>
-        <div class="exp"><h3>Problem solving</h3><p>Debugging complex technical issues and designing robust fixes when the stakes are high.</p></div>
-      </div>
-    </section>
-
-    <section id="experience" class="band">
-      <h2>Experience</h2>
-      <ol class="timeline">
-        <li>
-          <span class="when">2022 — Present</span>
-          <h3>Senior Operations Manager</h3>
-          <ul>
-            <li>Optimized technical support workflows for enterprise clients.</li>
-            <li>Managed cross-functional teams in high-pressure environments.</li>
-            <li>Implemented digital blueprint systems for IT infrastructure.</li>
-          </ul>
-        </li>
-        <li>
-          <span class="when">2019 — 2022</span>
-          <h3>Technical Support Lead</h3>
-          <ul>
-            <li>Solved complex problems in C++ and Java systems.</li>
-            <li>Developed automated support protocols for large-scale deployments.</li>
-            <li>Collaborated with developers on technical architecture.</li>
-          </ul>
-        </li>
-        <li>
-          <span class="when">2016 — 2019</span>
-          <h3>IT Consultant</h3>
-          <ul>
-            <li>Consulted on operations management for tech startups.</li>
-            <li>Specialized in Python-based automation solutions.</li>
-            <li>Managed technical documentation and support tickets.</li>
-          </ul>
-        </li>
-      </ol>
-    </section>
-
-    <section id="services" class="band light">
-      <h2>Professional services</h2>
-      <p class="muted">Book any of these through the request form and I'll get back to you.</p>
-      <div class="pro-services">
-        <a class="pro" href="#request" data-service="Resume writing"><h3>Tech resumes</h3><p>Tailored technical resumes that show your C++, Python and Java skills to top IT employers.</p><span class="more">Book resume<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
-        <a class="pro" href="#request" data-service="Operations management"><h3>Operations management</h3><p>Streamlined technical workflows and infrastructure management for high-availability systems.</p><span class="more">Book management<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
-        <a class="pro" href="#request" data-service="Technical solutions"><h3>Technical solutions</h3><p>Deep-dive analysis and architecture for complex software problems in enterprise environments.</p><span class="more">Book solution<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
-        <a class="pro" href="#request" data-service="IT support"><h3>IT support</h3><p>Expert troubleshooting and maintenance for complex IT environments and specialized hardware.</p><span class="more">Book support<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
-        <a class="pro" href="#request" data-service="Development"><h3>Development</h3><p>Scalable full-stack development with modern frameworks, built for performance and security.</p><span class="more">Book development<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
-        <a class="pro" href="#request" data-service="Consulting"><h3>Consulting</h3><p>Advanced consulting and code optimization for C++, Java and Python applications.</p><span class="more">Book consulting<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m0 0-6-6m6 6-6 6"/></svg></span></a>
-      </div>
-    </section>
-
-    <section id="repairs" class="band light">
-      <h2>Tech repair services</h2>
-      <p class="muted">Phones, computers and just about any other tech. Message me to describe the problem and get a quote.</p>
-      <div class="services">
-        <div class="service">
-          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div>
-          <h3>Cellphones &amp; tablets</h3>
-          <ul>
-            <li>Cracked screen &amp; back glass replacement</li>
-            <li>Battery replacement</li>
-            <li>Charging port, speaker &amp; microphone fixes</li>
-            <li>Camera &amp; button repairs</li>
-            <li>Water damage diagnosis</li>
-          </ul>
-        </div>
-        <div class="service">
-          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19.5h20"/></svg></div>
-          <h3>Laptops &amp; desktops</h3>
-          <ul>
-            <li>Screen, keyboard &amp; battery replacement</li>
-            <li>SSD &amp; RAM upgrades for speed</li>
-            <li>Windows install, setup &amp; updates</li>
-            <li>Virus &amp; malware removal</li>
-            <li>Overheating, fans &amp; cleaning</li>
-          </ul>
-        </div>
-        <div class="service">
-          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 1 5-3.8l-2.4 2.4 1.8 1.8 2.4-2.4a4 4 0 0 1-5.3 5L7.5 18a2.1 2.1 0 0 1-3-3l8.5-8.5"/></svg></div>
-          <h3>Everything else</h3>
-          <ul>
-            <li>Data recovery &amp; backups</li>
-            <li>Phone-to-phone data transfer</li>
-            <li>Wi-Fi, printer &amp; home network setup</li>
-            <li>Game consoles &amp; other electronics</li>
-            <li>Not sure? Just ask</li>
-          </ul>
-        </div>
-      </div>
-      <div class="steps">
-        <div><span>1</span><a href="#request">Fill in the request form</a>&nbsp;or message me</div>
-        <div><span>2</span>I diagnose it and give you a quote</div>
-        <div><span>3</span>I fix it and get it back to you</div>
-      </div>
-    </section>
-
-    <section id="request" class="band">
-      <h2>Book a service or repair</h2>
-      <p class="muted">Tell me what you need and how to reach you. I'll get back to you with a quote.</p>
+    <section id="request" class="wrap ruled">
+      <h2>Book a service or repair. <span>Tell me what you need and I'll get back to you with a quote.</span></h2>
       <form id="request-form" class="form" novalidate>
         <!-- Web3Forms access key: forwards submissions to your inbox. Your email address never appears on the site. -->
         <input type="hidden" name="access_key" value="7a9786e1-c2fb-4779-aa5c-d119d5e31f47">
@@ -238,28 +355,8 @@
       </form>
     </section>
 
-    <section id="software" class="band">
-      <h2>Software I make</h2>
-      <p class="muted">Small, focused apps that solve everyday problems. All of them are ready to use now.</p>
-      <ul class="app-grid">
-        <li><a href="software.html#saaj"><img src="icons/saaj.png" alt="" width="56" height="56"><span><strong>Saaj</strong><small>Windows, Android, iPhone</small></span></a></li>
-        <li><a href="software.html#ekrita"><img src="icons/ekrita.png" alt="" width="56" height="56"><span><strong>EKRITA</strong><small>Windows, Android, iPhone</small></span></a></li>
-        <li><a href="software.html#flora"><img src="icons/flora.png" alt="" width="56" height="56"><span><strong>FLORA</strong><small>Windows, Android, Android TV, iPhone</small></span></a></li>
-        <li><a href="software.html#noxil"><img src="icons/noxil.svg" alt="" width="56" height="56"><span><strong>Noxil</strong><small>Windows, Android</small></span></a></li>
-        <li><a href="software.html#vitricsui"><img src="icons/vitricsui.png" alt="" width="56" height="56"><span><strong>VITRICSUI</strong><small>Windows</small></span></a></li>
-        <li><a href="software.html#mail-ai"><img src="icons/mail-ai.png" alt="" width="56" height="56"><span><strong>Mail AI</strong><small>Windows</small></span></a></li>
-        <li><a href="software.html#adshield"><img src="icons/adshield.png" alt="" width="56" height="56"><span><strong>AdShield</strong><small>Windows</small></span></a></li>
-        <li><a href="software.html#my-journal"><img src="icons/my-journal.png" alt="" width="56" height="56"><span><strong>MY-JOURNAL</strong><small>Android</small></span></a></li>
-        <li><a href="software.html#bulk-messenger"><img src="icons/bulk-messenger.svg" alt="" width="56" height="56"><span><strong>Bulk Messenger</strong><small>Android</small></span></a></li>
-        <li><a href="software.html#pagewright"><img src="icons/pagewright.svg" alt="" width="56" height="56"><span><strong>Pagewright</strong><small>Browser</small></span></a></li>
-      </ul>
-      <a class="btn" href="software.html">See all downloads</a>
-      <p class="muted">Also in the works: Reflect, a cross-platform app for taking a moment each day to look back.</p>
-    </section>
-
-    <section id="connect" class="band connect">
-      <h2>Connect with me</h2>
-      <p class="muted">Need a repair, have a question, or want to work together? Message me on any of these.</p>
+    <section id="connect" class="wrap ruled">
+      <h2>Connect with me. <span>Need a repair, have a question, or want to work together?</span></h2>
       <div class="socials">
         <a class="social linkedin" href="https://www.linkedin.com/in/indepreet-singh-ubhi-332a79195/" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
@@ -281,12 +378,16 @@
     </section>
   </main>
 
-  <footer>
+  <footer class="wrap">
     <p>© <span id="year">2026</span> Inderpreet Singh Ubhi · ipsubhi.com</p>
   </footer>
 
-  <script src="site.js?v=3"></script>
-  <script src="hero.js?v=4"></script>
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/SplitText.min.js"></script>
+  <script src="site.js?v=4"></script>
+  <script src="home.js?v=1"></script>
+  <script src="hero.js?v=5"></script>
   <script>
     const form = document.getElementById('request-form');
     const statusEl = form.querySelector('.form-status');
@@ -305,9 +406,6 @@
     document.querySelectorAll('[data-service]').forEach(a => a.addEventListener('click', () => {
       serviceSelect.value = a.dataset.service;
       syncDevice();
-    }));
-    document.querySelectorAll('a[href="#request"]:not([data-service])').forEach(a => a.addEventListener('click', () => {
-      if (a.closest('.steps')) { serviceSelect.value = 'Device repair'; syncDevice(); }
     }));
 
     form.addEventListener('submit', async (e) => {
